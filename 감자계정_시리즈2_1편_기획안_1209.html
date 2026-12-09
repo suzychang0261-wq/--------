@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>감자 시리즈2 1편 기획안</title>
+<meta name="claude:search" content="재료 캐릭터 요리 계정의 시리즈2(완성 요리 영양) 1편 기획 보고서. 감자 대파 양파 수프와 뽈뽀의 우선순위 근거, 1인분 kcal 계산표, 스톱모션 릴스 컷 구성, 비용 추정과 결정 항목을 담았다. 콘텐츠 기획안, 제작 브리프 형식.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 차분한 제작 브리프, 결론 먼저, 수치는 출처와 함께
+   IDEA: 레시피 카드와 촬영 콘티가 합쳐진 주방 벽 보드
+   PICTURE: 수프 한 그릇 위에 1인분 kcal가 크게 뜨는 그림 + 재료별 kcal 막대
+   COLOUR and TYPE: 흰 바탕, 대파 초록 띠, 감자 캐릭터 비니의 하늘색 강조 / Jua 제목 + Noto Sans KR 본문
+   LAYOUT: 첫 화면 결론과 그림, 이후 근거, 컷 구성, 비용, 결정 항목 순 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#13170f);--ink:light-dark(#1d2219,#eef2e8);--sub:light-dark(#5b6453,#a9b3a0);--leek:light-dark(#3f6b3a,#7fb26f);--leekbg:light-dark(#eaf2e6,#1d2a19);--sky:light-dark(#2f8fc4,#7cc4e8);--pot:light-dark(#d9a441,#e7bd62);--line:light-dark(#dde3d6,#2c3527);--card:light-dark(#f6f8f3,#1a2016)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0 0 14px}
+h1{font-size:clamp(32px,4.6vw,50px)}h2{font-size:clamp(26px,3vw,34px)}
+h3{font-size:18px;margin:0 0 8px}
+p{margin:0 0 12px;max-width:68ch}.sub{color:var(--sub)}.small{font-size:13.5px;color:var(--sub)}
+.hero{background:var(--leekbg)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.pill{display:inline-block;font-size:13.5px;padding:3px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--line);margin:0 6px 8px 0}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px}
+.kpi b{display:block;font-family:Jua,sans-serif;font-weight:400;font-size:clamp(24px,3vw,32px);color:var(--leek);white-space:nowrap}
+.kpi span{font-size:13.5px;color:var(--sub)}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.scroll{overflow-x:auto}nav.scroll{display:flex;gap:18px;white-space:nowrap;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:14.5px}
+nav a{color:var(--leek);text-decoration:none;flex:none}nav a:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:5}}
+html{scroll-padding-top:72px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0 6px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;font-size:14px;color:var(--sub)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.bars{display:grid;gap:8px;margin:10px 0}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14.5px}
+.bar i{display:block;height:16px;border-radius:5px;background:var(--leek)}
+.bar i.s{background:var(--sky)}.bar i.p{background:var(--pot)}
+.bar em{font-style:normal;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tl{display:flex;height:54px;border-radius:12px;overflow:hidden;margin:14px 0 6px;border:1px solid var(--line)}
+.tl div{display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;border-right:1px solid rgba(255,255,255,.5);text-align:center;line-height:1.2;padding:0 2px}
+.dec li{margin-bottom:8px}
+.callout{border-left:4px solid var(--sky);padding:10px 14px;background:var(--card);border-radius:0 12px 12px 0;margin:14px 0}
+@media(max-width:760px){.hgrid,.two{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}}
+@media(max-width:600px){.kpis{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--sub)}.stack td:empty{display:none}.bar{grid-template-columns:6em minmax(0,1fr) 4em}.tl div{font-size:11px}}
+@media(prefers-reduced-motion:no-preference){.steam{animation:rise 3.2s ease-in-out infinite}@keyframes rise{0%{opacity:0;transform:translateY(8px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-18px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="scroll" aria-label="목차"><a href="#why">우선순위 근거</a><a href="#kcal">1인분 kcal</a><a href="#cuts">릴스 컷 구성</a><a href="#carousel">캡션과 캐러셀</a><a href="#cost">비용 추정</a><a href="#next">2편 뽈뽀</a><a href="#decide">결정 항목</a></nav>
+
+<section class="band hero"><div class="wrap hgrid">
+<div>
+<span class="pill">재료 캐릭터 계정</span><span class="pill">시리즈2 완성 요리 영양</span><span class="pill">2026-12-09 작성, 0크레딧</span>
+<h1>시리즈2 1편은 감자 대파 양파 수프, 1인분 약 245kcal로 갑니다</h1>
+<p>레시피 g이 이미 확정돼 있고(출처 12곳 교차), 구글 트렌드에서 감자수프 검색이 11월 말부터 처음으로 잡히기 시작했습니다. 뽈뽀는 지난해 연말(12월 셋째 주~1월 첫 주)에 검색이 몰렸던 만큼 2편으로 연말 창에 맞춥니다.</p>
+<div class="kpis">
+<div class="kpi"><b>245 kcal</b><span>수프 1인분 (2인분 490kcal ÷ 2)</span></div>
+<div class="kpi"><b>25초</b><span>스톱모션 릴스 7컷 구성안</span></div>
+<div class="kpi"><b>약 38.5</b><span>예상 크레딧 (1편 단가 기준 추정)</span></div>
+</div>
+</div>
+<div class="fig" aria-label="수프 한 그릇과 1인분 kcal 그림"><svg id="bowl" role="img"></svg></div>
+</div></section>
+
+<section class="band" id="why"><div class="wrap">
+<h2>우선순위 근거: 수프는 지금, 뽈뽀는 연말</h2>
+<p class="sub">구글 트렌드 한국, 최근 5년, 네 검색어 동시 비교(가장 높은 주 = 100). 값이 0이 아닌 주만 표시했습니다. 감자 요리 세션이 12-09에 조회한 값입니다.</p>
+<div class="fig" style="min-height:300px"><svg id="trend" role="img" aria-label="뽈뽀와 감자수프 주간 검색 지수"></svg></div>
+<div class="two" style="margin-top:18px">
+<div class="card"><h3>감자 대파 양파 수프를 1편으로</h3>
+<ul><li>감자수프가 5년 동안 0이다가 2026년 11월 22일 주부터 3, 4, 3으로 3주 연속 잡혔습니다. 겨울 수요가 막 올라오는 시점입니다.</li>
+<li>재료 g 확정, 사내여내 수프 조사(출처 12곳) 재사용으로 추가 조사 0크레딧.</li>
+<li>시리즈1 감자편을 본 사람이 바로 이어 볼 수 있는 같은 주인공 감자 요리입니다.</li></ul></div>
+<div class="card"><h3>뽈뽀를 2편, 연말 창으로</h3>
+<ul><li>뽈뽀는 네 검색어 중 유일하게 꾸준히 잡히고, 2025년 12월 21일 주 34, 2026년 1월 4일 주 27로 연말에 올랐습니다.</li>
+<li>최근 12월 6일 주도 25로, 같은 흐름이면 12월 20일~1월 4일 사이 게시가 유리합니다(추정, 1년치 패턴 기준).</li>
+<li>문어감자, 대파수프는 의미 있는 값이 없어 단독 편으로는 보류합니다.</li></ul></div>
+</div>
+<div class="callout">한계: 한국은 구글 검색량이 적어 상대값이 작습니다. 네이버 데이터랩 수치는 이번 기획에서 제외했고, 확보되면 2편 게시일만 다시 확인하면 됩니다.</div>
+</div></section>
+
+<section class="band" id="kcal" style="background:var(--card)"><div class="wrap">
+<h2>1인분 kcal 계산: 수프 245, 뽈뽀 445</h2>
+<p class="sub">USDA FoodData Central(SR Legacy) 100g당 값으로 계산했고, 각 값은 서로 다른 데이터베이스 2곳 이상에서 같은 수치인지 대조했습니다. 국가표준식품성분표 값은 이번에 원문 확인을 못 해 USDA를 썼습니다.</p>
+<div class="two">
+<div>
+<h3>감자 대파 양파 수프 (2인분)</h3>
+<div class="bars" id="soupBars"></div>
+<table class="stack"><thead><tr><th>재료</th><th class="n">양</th><th class="n">100g당</th><th class="n">kcal</th></tr></thead><tbody id="soupT"></tbody></table>
+</div>
+<div>
+<h3>뽈뽀 한국 부엌형 (2인분)</h3>
+<div class="bars" id="pulBars"></div>
+<table class="stack"><thead><tr><th>재료</th><th class="n">양</th><th class="n">100g당</th><th class="n">kcal</th></tr></thead><tbody id="pulT"></tbody></table>
+</div>
+</div>
+<div class="callout">확인 필요 3가지. 1) 자숙문어는 USDA 익힌 문어(164kcal) 값을 썼는데, 한국 자숙문어는 수분이 더 많으면 실제보다 높게 나올 수 있습니다(추정). 2) 육수는 시판 닭육수 기준이며 채수를 쓰면 더 낮아집니다. 3) 우유 50ml는 50g으로 계산했습니다. 영상과 캡션에는 "약 245kcal"처럼 반올림해 씁니다.</div>
+</div></section>
+
+<section class="band" id="cuts"><div class="wrap">
+<h2>릴스 컷 구성: 25초, 캐릭터는 처음과 끝만</h2>
+<p class="sub">시리즈2 규칙대로 주인공은 완성 요리, 감자 캐릭터는 조연입니다. minix 레퍼런스처럼 스톱모션 질감, 만드는 법은 화면에서 짧게 보여 주고 전문은 캡션에 둡니다.</p>
+<div class="tl" id="tl" aria-label="컷별 길이 타임라인"></div>
+<div class="scroll"><table class="stack"><thead><tr><th>컷</th><th class="n">길이</th><th>화면</th><th>자막 (한국어 / 영어)</th></tr></thead><tbody id="cutT"></tbody></table></div>
+<p class="small">공통: 이미지 안에 한글 글자 없음, 자막은 캡컷에서 얹기. 팔은 계정 공통 진한 주황 모루 팔, 손가락 3개. 레퍼런스 소품(나비넥타이, 헤드폰, 선글라스, 앞치마) 쓰지 않음. 대파 흰 부분은 갈색 내지 않게 볶는 장면으로.</p>
+</div></section>
+
+<section class="band" id="carousel" style="background:var(--leekbg)"><div class="wrap two">
+<div>
+<h2>캡션 초안</h2>
+<div class="card" style="background:var(--bg)"><p style="white-space:pre-line;margin:0">감자가 수프가 되는 날.
+버터에 양파와 대파를 천천히 볶고, 감자와 육수를 넣어 부드럽게 갈았어요.
+1인분 약 245kcal.
+
+재료 (2인분)
+버터 20g, 양파 100g, 대파 흰 부분 150g, 분질 감자 250g, 육수 550ml, 우유 50ml, 월계수잎 1장
+
+만드는 법
+1. 버터에 양파, 대파를 갈색이 나지 않게 볶아요
+2. 감자, 육수, 월계수잎을 넣고 감자가 익을 때까지 끓여요
+3. 월계수잎을 빼고 갈아서 우유로 농도를 맞춰요
+
+다음엔 문어 친구랑 만나요.</p></div>
+<p class="small" style="margin-top:8px">영양 표현은 수치와 영양소의 일반적인 역할만 씁니다. 질병 효능, "제철 감자" 표현은 쓰지 않습니다(겨울 감자는 저장 감자).</p>
+</div>
+<div>
+<h2>사내여내와 겹치지 않게</h2>
+<table class="stack"><thead><tr><th>구분</th><th>감자 캐릭터 계정</th><th>사내여내</th></tr></thead><tbody>
+<tr><td>형식</td><td>스톱모션 릴스, 캐릭터 조연</td><td>실사 캐러셀과 릴스</td></tr>
+<tr><td>kcal</td><td>표시함 (1인분 계산값)</td><td>표시 안 함</td></tr>
+<tr><td>대파 감자 수프</td><td>이번 1편</td><td>이미 캐러셀로 게시, 재게시 시 중복</td></tr>
+<tr><td>게시일</td><td colspan="2">같은 요리를 같은 날 올리지 않음, 사진과 영상은 따로 제작</td></tr>
+</tbody></table>
+</div>
+</div></section>
+
+<section class="band" id="cost"><div class="wrap">
+<h2>비용 추정: 약 38.5크레딧, 생성 전 다시 허락받습니다</h2>
+<p class="sub">시리즈1 1편 보완 실제 사용량(키프레임 1장 1.5크레딧, 영상 2컷 8크레딧) 단가를 그대로 적용한 추정입니다.</p>
+<div class="bars" id="costBars"></div>
+<p class="small">줄이는 방법: 3번, 4번 컷을 하나로 합치면 6컷, 약 33크레딧. 컷 1과 7은 시리즈1 감자 기준 시트(v3)를 그대로 쓰므로 새 캐릭터 시트 비용은 없습니다.</p>
+</div></section>
+
+<section class="band" id="next" style="background:var(--card)"><div class="wrap">
+<h2>2편 뽈뽀 미리 잡아 둘 것</h2>
+<ul>
+<li>재료(2인분, 한국 부엌형): 자숙문어 250g, 감자 2개 약 300g, 올리브유 2큰술, 파프리카 가루 단맛 1작은술과 매운맛 1/2작은술, 굵은소금 1/2작은술. 정통형(생문어 800g, 감자 400g)은 문서에 함께 보관.</li>
+<li>1인분 약 445kcal(자숙문어 수분에 따라 낮아질 수 있음, 추정).</li>
+<li>게시 목표 창: 12월 20일 주 ~ 1월 4일 주. 구성은 1편 컷 구조를 그대로 재사용해 기획 시간을 줄입니다.</li>
+<li>남은 확인: 감자 2개 실측 무게, 굵은소금 g(출처에 g 표기가 없음).</li>
+</ul>
+</div></section>
+
+<section class="band" id="decide"><div class="wrap">
+<h2>수지 님이 정해 주실 것</h2>
+<ol class="dec">
+<li>1편 요리 확정: 감자 대파 양파 수프로 진행할지</li>
+<li>컷 수: 7컷 25초(약 38.5크레딧) 또는 6컷(약 33크레딧)</li>
+<li>kcal 표기: 영상 6번 컷 화면에 "약 245kcal" 표시 + 캡션에 재료별 표, 이 방식으로 갈지</li>
+<li>게시일: 1편 12월 셋째 주, 2편 뽈뽀 12월 20일~1월 4일 사이 안</li>
+<li>다음 단계 허락: 7컷 키프레임 프롬프트 전문을 먼저 보여 드리고, 생성은 컷마다 다시 허락받기</li>
+</ol>
+<p class="small">수치 출처: USDA FoodData Central SR Legacy (버터 가염 FDC 173410 717kcal, 양파 생 170000 40kcal, Welsh onion 생 170007 34kcal, 감자 껍질 포함 생 170026 77kcal, 닭육수 RTS 174536 6kcal, 우유 전지 3.25% 172217 61kcal, 올리브유 171413 884kcal, 파프리카 171329 282kcal, 문어 익힌 것 175102 164kcal). 각 값은 MyFoodData, FoodStruct, FatSecret 등 USDA 인용 사이트 2곳 이상에서 같은 값인지 대조. 트렌드: Google Trends KR 5년, 12-09 조회.</p>
+</div></section>
+
+<script>
+{
+const soup=[["버터",20,"20g",717],["양파",100,"100g",40],["대파 흰 부분",150,"150g",34],["분질 감자",250,"250g",77],["육수",550,"550ml",6],["우유",50,"50ml",61],["월계수잎",0,"1장",0]];
+const pul=[["자숙문어",250,"250g",164],["감자",300,"약 300g",77],["올리브유",27,"2큰술 27g",884],["파프리카 가루",3.45,"1.5작은술 3.5g",282],["굵은소금",0,"1/2작은술",0]];
+const cls=["","s","p"];
+function render(rows,bid,tid){
+  const k=rows.map(r=>r[1]*r[3]/100);const tot=k.reduce((a,b)=>a+b,0);const mx=Math.max(...k);
+  document.getElementById(bid).innerHTML=rows.map((r,i)=>k[i]<1?"":`<div class="bar"><span>${r[0]}</span><i class="${cls[i%3]}" style="width:${(k[i]/mx*100).toFixed(1)}%"></i><em>${Math.round(k[i])}</em></div>`).join("");
+  document.getElementById(tid).innerHTML=rows.map((r,i)=>`<tr><td>${r[0]}</td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${k[i]<1?"0":Math.round(k[i])}</td></tr>`).join("")+`<tr class="tot"><td>합계 2인분</td><td></td><td></td><td class="n">${Math.round(tot)}</td></tr><tr class="tot"><td>1인분</td><td></td><td></td><td class="n">약 ${Math.round(tot/2/5)*5}</td></tr>`;
+}
+render(soup,"soupBars","soupT");render(pul,"pulBars","pulT");
+
+const cuts=[["1",3,"감자 캐릭터가 빈 냄비 옆에 서서 비니를 고쳐 씀","오늘은 내가 수프가 될 차례! / Today, I become soup!","#2f8fc4"],
+["2",4,"버터 20g, 양파, 대파, 감자, 육수, 우유가 하나씩 톡톡 놓임 (탑뷰 스톱모션)","재료는 딱 여섯 가지 / Just six ingredients","#3f6b3a"],
+["3",4,"녹는 버터 위에 양파와 대파가 조금씩 움직이며 볶아짐, 갈색 없음","버터에 양파랑 대파를 천천히 / Slowly, in butter","#4f7d47"],
+["4",4,"감자와 육수, 월계수잎이 들어가고 김이 오름","감자랑 육수 넣고 보글보글 / Potatoes in, simmer","#5f8f55"],
+["5",3,"블렌더로 갈고 우유가 한 줄기 들어감","곱게 갈아서 우유 조금 / Blend, add milk","#6f9f63"],
+["6",4,"완성 한 그릇 클로즈업, 김이 오름","1인분 약 245kcal / About 245 kcal per serving","#d9a441"],
+["7",3,"감자 캐릭터가 그릇 옆에서 팔을 흔들며 인사, 문어 다리가 화면 끝에 살짝","다음엔 문어 친구랑 만나! / Next: my octopus friend!","#2f8fc4"]];
+const total=cuts.reduce((a,c)=>a+c[1],0);
+document.getElementById("tl").innerHTML=cuts.map(c=>`<div style="width:${c[1]/total*100}%;background:${c[4]}">${c[0]}<br>${c[1]}초</div>`).join("");
+document.getElementById("cutT").innerHTML=cuts.map(c=>`<tr><td>${c[0]}</td><td class="n">${c[1]}초</td><td>${c[2]}</td><td>${c[3].replace(" / ","<br><span class='small'>")}</span></td></tr>`).join("");
+
+const cost=[["키프레임 7장",10.5,"s"],["영상 7컷",28,""],["합계",38.5,"p"]];
+document.getElementById("costBars").innerHTML=cost.map(c=>`<div class="bar"><span>${c[0]}</span><i class="${c[2]}" style="width:${c[1]/38.5*100}%"></i><em>${c[1]}</em></div>`).join("");
+
+const css=getComputedStyle(document.documentElement);
+const v=n=>css.getPropertyValue(n).trim()||"#3f6b3a";
+const bowl=document.getElementById("bowl");
+const drawBowl=()=>{const W=bowl.clientWidth,H=bowl.clientHeight;const cx=W/2,cy=H*0.62,r=Math.min(W*0.42,H*0.42);
+bowl.innerHTML=`<defs><radialGradient id="sp" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#f7e3a6"/><stop offset="1" stop-color="#e2be63"/></radialGradient><linearGradient id="bw" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9ded3"/></linearGradient></defs>
+<ellipse cx="${cx}" cy="${cy+r*0.62}" rx="${r*0.95}" ry="${r*0.14}" fill="#000" opacity=".12"/>
+<path d="M${cx-r} ${cy} A${r} ${r*0.78} 0 0 0 ${cx+r} ${cy} Z" fill="url(#bw)" stroke="#c9cfc1"/>
+<ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r*0.26}" fill="#eef1ea" stroke="#c9cfc1"/>
+<ellipse cx="${cx}" cy="${cy+2}" rx="${r*0.9}" ry="${r*0.21}" fill="url(#sp)"/>
+<circle cx="${cx-r*0.2}" cy="${cy}" r="${r*0.05}" fill="#6f9f63"/><circle cx="${cx+r*0.1}" cy="${cy+r*0.06}" r="${r*0.04}" fill="#6f9f63"/><circle cx="${cx+r*0.32}" cy="${cy-r*0.04}" r="${r*0.035}" fill="#6f9f63"/>
+${[-0.3,0,0.3].map((o,i)=>`<path class="steam" style="animation-delay:${i*0.7}s" d="M${cx+o*r} ${cy-r*0.3} q${r*0.06} -${r*0.1} 0 -${r*0.2} q-${r*0.06} -${r*0.1} 0 -${r*0.2}" fill="none" stroke="${v('--sub')}" stroke-width="3" stroke-linecap="round" opacity=".6"/>`).join("")}
+<text x="${cx}" y="${Math.max(44,cy-r*1.05)}" text-anchor="middle" font-family="Jua,sans-serif" font-size="${Math.min(64,W/6)}" fill="${v('--leek')}">245 kcal</text>
+<text x="${cx}" y="${Math.max(44,cy-r*1.05)+26}" text-anchor="middle" font-size="14" fill="${v('--sub')}">감자 대파 양파 수프 1인분</text>`;};
+const ro1=new ResizeObserver(drawBowl);ro1.observe(bowl);
+
+const pts=[["2022-11-20",0,26],["2024-02-11",0,21],["2024-03-31",20,0],["2024-09-22",0,26],["2024-10-06",0,23],["2025-04-06",0,22],["2025-08-03",0,27],["2025-12-21",0,34],["2026-01-04",0,27],["2026-02-08",0,24],["2026-08-23",0,100],["2026-09-06",0,28],["2026-10-18",0,25],["2026-11-22",3,12],["2026-11-29",4,20],["2026-12-06",3,25]];
+const tr=document.getElementById("trend");
+const drawT=()=>{const W=tr.clientWidth,H=tr.clientHeight,L=34,R=12,T=14,B=40;const t0=Date.parse("2021-12-05"),t1=Date.parse("2026-12-13");
+const x=d=>L+(Date.parse(d)-t0)/(t1-t0)*(W-L-R),y=n=>T+(1-n/100)*(H-T-B);const narrow=W<520;
+let s="";[0,25,50,75,100].forEach(g=>{s+=`<line x1="${L}" x2="${W-R}" y1="${y(g)}" y2="${y(g)}" stroke="${v('--line')}"/>`+(narrow&&g%50?"":`<text x="${L-6}" y="${y(g)+4}" text-anchor="end" font-size="12" fill="${v('--sub')}">${g}</text>`)});
+[2022,2023,2024,2025,2026].forEach(yr=>{const d=yr+"-01-01";s+=`<text x="${x(d)}" y="${H-B+18}" text-anchor="middle" font-size="12" fill="${v('--sub')}">${narrow?String(yr).slice(2)+"년":yr+"년"}</text>`});
+const bw=Math.max(3,W/180);
+pts.forEach(p=>{if(p[2])s+=`<rect x="${x(p[0])-bw/2}" y="${y(p[2])}" width="${bw}" height="${y(0)-y(p[2])}" fill="${v('--leek')}" rx="1"><title>${p[0]} 뽈뽀 ${p[2]}</title></rect>`;if(p[1])s+=`<rect x="${x(p[0])+bw/2+1}" y="${y(p[1])}" width="${bw}" height="${y(0)-y(p[1])}" fill="${v('--sky')}" rx="1"><title>${p[0]} 감자수프 ${p[1]}</title></rect>`});
+const lx=x("2025-12-21");s+=`<text x="${lx}" y="${y(34)-8}" text-anchor="middle" font-size="12" fill="${v('--ink')}">연말 34</text>`;
+s+=`<text x="${x("2026-08-23")-6}" y="${y(100)+12}" text-anchor="end" font-size="12" fill="${v('--sub')}">8월 단발 100</text>`;
+s+=`<g font-size="13"><rect x="${L+8}" y="${T+2}" width="12" height="12" fill="${v('--leek')}"/><text x="${L+26}" y="${T+13}" fill="${v('--ink')}">뽈뽀</text><rect x="${L+70}" y="${T+2}" width="12" height="12" fill="${v('--sky')}"/><text x="${L+88}" y="${T+13}" fill="${v('--ink')}">감자수프</text></g>`;
+tr.innerHTML=s;};
+const ro2=new ResizeObserver(drawT);ro2.observe(tr);
+}
+</script>
+</body>
+</html>
