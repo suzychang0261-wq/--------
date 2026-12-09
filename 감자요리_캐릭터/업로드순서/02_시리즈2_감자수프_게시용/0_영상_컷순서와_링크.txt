@@ -1,0 +1,13 @@
+[시리즈2 1편 영상 8컷, 캡컷에 이 순서대로 넣기] 각 4초, 합계 32초
+01 감자 인사          https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_105644_531870e5-cb4e-4be7-989f-808406365a61.mp4
+02 넷이 모임          https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_105645_1a50231a-02b8-4eec-8f38-ce5e05fa5962.mp4
+03 버터 녹이기        https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_105645_03a47bd2-af1a-47e9-9e75-3e93af8c39ea.mp4
+04 양파 대파 볶기     https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_105646_cdfbcbf6-9c4f-47db-b4e5-8f4b38e57a7e.mp4
+05 감자 육수 끓이기   https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_105645_70d400e6-88b4-499e-b7d7-860118833fff.mp4
+06 우유갑이 우유 붓기 https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_105929_fed835c5-e653-4deb-a4e1-a2785a2d2dc0.mp4
+07 완성 그릇          https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_105646_03ef5149-e3b1-49d8-ba5b-0c481bafe91a.mp4
+08 넷이 인사, 문어 다리 https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_105930_2cfe4d12-fff6-4c3c-b0c8-1c30a19b6947.mp4
+
+자막: 2_자막_한국어.srt (위), 3_자막_영어.srt (아래). 각 컷 4초에 맞춰 둠
+소리: 컷마다 짧은 효과음만 넣도록 생성함. 배경음악은 캡컷에서 한 곡으로 얹기
+스톱모션 느낌을 원하면 캡컷에서 12fps로 바꾸기 (시리즈1과 같은 방식)

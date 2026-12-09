@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:04,000
+Today, I become soup!
+
+2
+00:00:04,000 --> 00:00:08,000
+Soup friends, assemble!
+
+3
+00:00:08,000 --> 00:00:12,000
+Melt 20 g butter first
+
+4
+00:00:12,000 --> 00:00:16,000
+Onion and leek, slowly
+
+5
+00:00:16,000 --> 00:00:20,000
+Potatoes and stock, simmer
+
+6
+00:00:20,000 --> 00:00:24,000
+Blend, then a splash of milk
+
+7
+00:00:24,000 --> 00:00:28,000
+About 245 kcal per serving
+
+8
+00:00:28,000 --> 00:00:32,000
+Next: my octopus friend!
+
