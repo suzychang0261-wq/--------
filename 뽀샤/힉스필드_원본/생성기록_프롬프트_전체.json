@@ -1,0 +1,1321 @@
+[
+ {
+  "file": "이미지/1209_1356_seedream_5_5_a84593b8.png",
+  "id": "a84593b8-cffd-47f9-ab40-29e2c7b7860d",
+  "model": "seedream_5_5",
+  "kst": "1209_1356",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_045644_a84593b8-cffd-47f9-ab40-29e2c7b7860d.png",
+  "params": {
+   "prompt": "Scene: exactly the same office desk, window with blue dusk city lights, desk lamp, laptop, potted plant, grey office chair and camera angle as the attached previous image, a few minutes later. The plain smartphone still lies on the left part of the desk, now with a small round closed compact mirror and a short pink lip balm tube placed next to it. Camera: same straight front view and distance, the bear in the center filling about 45% of the frame height. Pose and expression: a hilarious total transformation into a shameless glam diva. The bear now sits bolt upright in the chair with its chest puffed out proudly and chin lifted high, one eye shut in a big cheeky exaggerated wink while the other small black bead eye stays open and sparkling, one thin eyebrow arched up smugly, its big thick lips freshly coated and super glossy, puckered forward into an exaggerated kissy pout that catches a tiny bright highlight; its fur tuft on top of the head is fluffed up tall and proudly styled, the fur on its head brushed neat and full; the mustard scarf retied neatly into a cute bow at the neck; one paw holds up a small dark brown quilted handbag with no logo right beside its face as if showing it off, the other paw strikes a confident little pose on its hip. The whole face is clearly visible from the front. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo around the whole silhouette, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush, a plain cream belly patch with a small belly button, a mustard-yellow chunky knit scarf.\n\nReal photograph of a real plush bear at true small scale in a real location, shallow depth of field with the background softly blurred, soft cool window light mixed with a little warm lamp light, real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 9:16 frame; the top 18% of the frame is calm softly blurred wall and window top with no objects, and the top-left corner is plain and uncluttered. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur, no cartoon sparkles or drawn effects. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "9:16",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "fd53c03f-ff0d-4a56-9c85-45416bdee0f7",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_045516_fd53c03f-ff0d-4a56-9c85-45416bdee0f7.png"
+     }
+    }
+   ],
+   "resolution": "2k",
+   "background": "auto",
+   "batch_size": 1,
+   "width": 1536,
+   "height": 2720,
+   "folder_id": null
+  }
+ },
+ {
+  "file": "이미지/1209_1355_seedream_5_5_fd53c03f.png",
+  "id": "fd53c03f-ff0d-4a56-9c85-45416bdee0f7",
+  "model": "seedream_5_5",
+  "kst": "1209_1355",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261209_045516_fd53c03f-ff0d-4a56-9c85-45416bdee0f7.png",
+  "params": {
+   "prompt": "Scene: a real modern Korean open-plan office at early evening, the bear's own desk beside a large window, outside the window soft blue dusk with blurred city building lights, a small warm desk lamp glowing gently at the right edge of the desk, a closed laptop pushed aside, a small potted green plant, an empty grey office chair of a coworker softly blurred behind; the rest of the office quiet and softly blurred. Camera: straight front view at desk height from across the desk, medium-wide shot, the bear behind the desk in the center filling about 40% of the frame height, the desk front edge across the lower part of the frame. Pose and expression: a hilariously dramatic meltdown. The bear has completely melted face-down onto the desk like a deflated balloon, its round body slumped and spilling over the desk, one fluffy cheek squashed flat against the desk surface so its face is comically squished sideways, its big glossy lips smushed into a huge droopy sideways pout, both small black bead eyes half-open and staring blankly into nothing with an over-the-top 'my soul has left' look, thin eyebrows tilted up in exaggerated despair, round ears flopped down, both short arms dangling limply off the desk edge, its fur tuft flattened; a plain smartphone lies right in front of its squashed face with the screen lit up showing only a soft blank glow. The face stays clearly visible and readable from the front. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo around the whole silhouette, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush, a plain cream belly patch with a small belly button, a mustard-yellow chunky knit scarf.\n\nReal photograph of a real plush bear at true small scale in a real location, shallow depth of field with the background softly blurred, soft cool window light mixed with a little warm lamp light, real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 9:16 frame; the top 18% of the frame is calm softly blurred wall and window top with no objects, and the top-left corner is plain and uncluttered. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "9:16",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "resolution": "2k",
+   "background": "auto",
+   "batch_size": 1,
+   "width": 1536,
+   "height": 2720,
+   "folder_id": null
+  }
+ },
+ {
+  "file": "이미지/1209_0156_gpt_image_2_6_c7f54961.png",
+  "id": "c7f54961-2333-40c0-bba7-9936f17f68b6",
+  "model": "gpt_image_2_6",
+  "kst": "1209_0156",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165658_c7f54961-2333-40c0-bba7-9936f17f68b6.png",
+  "params": {
+   "prompt": "Scene: exactly the same bathroom, mirror, honey wooden frame, cream wall, mint tiles with the pink stripe, round window, counter, toothbrush cup and fixed camera as the attached first image, a few seconds later; the folded sweater is gone from the counter, the folded mustard-yellow scarf and a white towel headband ring lie on the counter; the bathrobe has been tossed away and is not in the frame. Camera: same fixed straight-on view, the reflected bear in the center filling about 45% of the frame height. Pose and expression: the bear is in the middle of pulling on the cream chunky knit sweater from the attached second image: its whole head is stuck inside the sweater, the knit stretched tight over a round head shape, its two round fluffy ears poking out above the stretched neck opening; both short fluffy arms are pushed up through the sleeves and raised in the air, the paws poking out of the cuffs; the sweater hem is still bunched up so its round cream belly patch with the small belly button shows below; its short legs stand wide apart as it wobbles. A funny, harmless struggle captured as a real still photo: movement is shown only by a slight natural motion blur on the paws. Absolutely no motion lines, no drawn marks, no cartoon effect lines, no illustration elements. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo on its arms and legs, short stubby body, round fluffy ears, a plain cream belly patch with a small belly button.\n\nReal photograph of a real plush bear at true small scale in a real bathroom, shallow depth of field, natural directional window light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 9:16 frame. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "9:16",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "957e0271-c240-45c5-bf5d-11408e9060dc",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_164615_957e0271-c240-45c5-bf5d-11408e9060dc.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "904cbd7f-2a7c-4d93-bc0f-1699da055c11",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165441_904cbd7f-2a7c-4d93-bc0f-1699da055c11.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "width": 752,
+   "height": 1344,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "652c0ddd-0d64-485a-ad76-66b8ccf4ecd9",
+     "name": "char_posha-base-v2",
+     "medias": [
+      {
+       "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤) v2 fur standard: small handcrafted plush bear, real photographed plush. Soft light beige-brown fur a little lighter at the tips, very fine long silky individual hairs like angora or baby-chick down, dense but airy, straight not curly, not clumped, soft translucent flyaway halo of fine hairs around the whole silhouette, matte, low contrast. Head much wider than the short stubby body, round fluffy ears, one small fur tuft sticking up on top of the head, small wide-set black bead eyes with sleepy half-lidded lids, thin light eyebrows, tiny round dark brown nose, big thick glossy rose-brown lips with a small relaxed pout on a pale cream muzzle, faint pink blush. Plain round cream belly patch with a small innie belly button, no drawing or symbol. Small round tail. Mustard-yellow chunky knit scarf tied in a knot at the neck. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not CGI, not a 3D render, not Pixar style, no clumped or terry-towel fur.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1209_0155_gpt_image_2_6_14849477.png",
+  "id": "14849477-24c6-4e03-9e38-7d432310cc1a",
+  "model": "gpt_image_2_6",
+  "kst": "1209_0155",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165555_14849477-24c6-4e03-9e38-7d432310cc1a.png",
+  "params": {
+   "prompt": "Scene: exactly the same bathroom, mirror, honey wooden frame, cream wall, mint tiles with the pink stripe, round window, counter, toothbrush cup and fixed camera as the attached first image, a few seconds later; the folded sweater is gone from the counter, the folded mustard-yellow scarf and the white towel headband still lie on the counter; the bathrobe has been tossed away and is not in the frame. Camera: same fixed straight-on view, the reflected bear in the center filling about 45% of the frame height. Pose and expression: the bear is in the middle of pulling on the cream chunky knit sweater from the attached second image: its whole head is stuck inside the sweater, the knit stretched tight over a round head shape with two little round ear bumps pushing against the knit, the empty neck opening twisted to one side; both short fluffy arms are pushed up through the sleeves and wave in the air above, the paws poking out of the cuffs; the sweater hem is still bunched up so its round cream belly patch with the small belly button shows below; its short legs stand wide apart as it wobbles. A funny, harmless struggle. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo on its arms and legs, short stubby body, a plain cream belly patch with a small belly button.\n\nReal photograph of a real plush bear at true small scale in a real bathroom, shallow depth of field, natural directional window light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 9:16 frame. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "9:16",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "957e0271-c240-45c5-bf5d-11408e9060dc",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_164615_957e0271-c240-45c5-bf5d-11408e9060dc.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "904cbd7f-2a7c-4d93-bc0f-1699da055c11",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165441_904cbd7f-2a7c-4d93-bc0f-1699da055c11.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "width": 752,
+   "height": 1344,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "652c0ddd-0d64-485a-ad76-66b8ccf4ecd9",
+     "name": "char_posha-base-v2",
+     "medias": [
+      {
+       "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤) v2 fur standard: small handcrafted plush bear, real photographed plush. Soft light beige-brown fur a little lighter at the tips, very fine long silky individual hairs like angora or baby-chick down, dense but airy, straight not curly, not clumped, soft translucent flyaway halo of fine hairs around the whole silhouette, matte, low contrast. Head much wider than the short stubby body, round fluffy ears, one small fur tuft sticking up on top of the head, small wide-set black bead eyes with sleepy half-lidded lids, thin light eyebrows, tiny round dark brown nose, big thick glossy rose-brown lips with a small relaxed pout on a pale cream muzzle, faint pink blush. Plain round cream belly patch with a small innie belly button, no drawing or symbol. Small round tail. Mustard-yellow chunky knit scarf tied in a knot at the neck. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not CGI, not a 3D render, not Pixar style, no clumped or terry-towel fur.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1209_0155_gpt_image_2_6_ceeb7489.png",
+  "id": "ceeb7489-4aa9-4b1a-bf43-e7fdf1868a1b",
+  "model": "gpt_image_2_6",
+  "kst": "1209_0155",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165548_ceeb7489-4aa9-4b1a-bf43-e7fdf1868a1b.png",
+  "params": {
+   "prompt": "Scene: exactly the same bathroom, mirror, honey wooden frame, cream wall, mint tiles with the pink stripe, round window, counter, toothbrush cup, folded cream knit sweater with the folded mustard-yellow scarf on top, and fixed camera as the attached first image, a few seconds later; the white towel headband now lies on the counter next to the toothbrush cup. Camera: same fixed straight-on view, the reflected bear in the center filling about 45% of the frame height. Pose and expression: the bear still wears the fluffy white waffle bathrobe; it has just finished brushing its fur with a tiny wooden hairbrush held up in one paw; its head fur is now combed smooth and glossy, the very fine long silky strands lying neatly in one direction and catching the window light with a soft sheen, only a faint translucent halo left at the edges, the small top tuft neatly combed into a tidy little curl; both round ears fully visible; chin lifted proudly toward the mirror, half-closed satisfied eyes, big glossy rose-brown lips in a smug little pout, thin eyebrows raised. The fur keeps exactly the same light beige-brown color and fineness as the reference, just smoothed; not a helmet, not plastic, not wet-looking. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush.\n\nReal photograph of a real plush bear at true small scale in a real bathroom, shallow depth of field, natural directional window light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 9:16 frame. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "9:16",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "957e0271-c240-45c5-bf5d-11408e9060dc",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_164615_957e0271-c240-45c5-bf5d-11408e9060dc.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "width": 752,
+   "height": 1344,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "652c0ddd-0d64-485a-ad76-66b8ccf4ecd9",
+     "name": "char_posha-base-v2",
+     "medias": [
+      {
+       "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤) v2 fur standard: small handcrafted plush bear, real photographed plush. Soft light beige-brown fur a little lighter at the tips, very fine long silky individual hairs like angora or baby-chick down, dense but airy, straight not curly, not clumped, soft translucent flyaway halo of fine hairs around the whole silhouette, matte, low contrast. Head much wider than the short stubby body, round fluffy ears, one small fur tuft sticking up on top of the head, small wide-set black bead eyes with sleepy half-lidded lids, thin light eyebrows, tiny round dark brown nose, big thick glossy rose-brown lips with a small relaxed pout on a pale cream muzzle, faint pink blush. Plain round cream belly patch with a small innie belly button, no drawing or symbol. Small round tail. Mustard-yellow chunky knit scarf tied in a knot at the neck. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not CGI, not a 3D render, not Pixar style, no clumped or terry-towel fur.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1209_0154_gpt_image_2_6_904cbd7f.png",
+  "id": "904cbd7f-2a7c-4d93-bc0f-1699da055c11",
+  "model": "gpt_image_2_6",
+  "kst": "1209_0154",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165441_904cbd7f-2a7c-4d93-bc0f-1699da055c11.png",
+  "params": {
+   "prompt": "Scene: exactly the same bathroom, mirror, honey wooden frame, cream wall, mint tiles with the pink stripe, round window, counter, toothbrush cup and fixed camera as the attached first image, a few seconds later; the bathrobe and towel headband are gone and the folded sweater is no longer on the counter, the folded mustard-yellow scarf is still on the counter. Camera: same fixed straight-on view, the reflected bear in the center filling about 55% of the frame height including its hair. Pose and expression: the bear has just pulled a cream chunky knit sweater over its head and its head has just popped out of the collar; static electricity has made all its fur stand on end: every very fine long silky strand has separated from its neighbors and lifted straight outward, turning the whole head into a huge soft uneven dandelion-like puff about two and a half times its normal size, the strands slightly curved and wispy, longest and wildest on top and at the sides, the small top tuft standing straight up, many fine strands visibly clinging to and stretching toward the knit collar, the fine flyaways glowing translucent in the window backlight; the fur on its arms is puffed out too; its two round ears are still readable as rounded shapes inside the puff; the fur around the eyes and the cream muzzle stays short so the face stays clear: half-closed deadpan eyes staring straight into the mirror, big glossy rose-brown lips pressed in a flat unimpressed line, thin eyebrows level. The fur keeps exactly the same light beige-brown color, the same fineness and the same soft matte texture as the reference fur, only standing apart strand by strand. Not spiky, not clumped, not zigzag, no cartoon lightning, no sparks, no frizzy curls, no afro texture, not a different hairstyle. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush.\n\nReal photograph of a real plush bear at true small scale in a real bathroom, shallow depth of field, natural directional window light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 9:16 frame. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "9:16",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "957e0271-c240-45c5-bf5d-11408e9060dc",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_164615_957e0271-c240-45c5-bf5d-11408e9060dc.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "19e8655e-9f27-4043-8379-eed37610423b",
+      "type": "media_input",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/19e8655e-9f27-4043-8379-eed37610423b.jpg"
+     }
+    }
+   ],
+   "width": 752,
+   "height": 1344,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "652c0ddd-0d64-485a-ad76-66b8ccf4ecd9",
+     "name": "char_posha-base-v2",
+     "medias": [
+      {
+       "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤) v2 fur standard: small handcrafted plush bear, real photographed plush. Soft light beige-brown fur a little lighter at the tips, very fine long silky individual hairs like angora or baby-chick down, dense but airy, straight not curly, not clumped, soft translucent flyaway halo of fine hairs around the whole silhouette, matte, low contrast. Head much wider than the short stubby body, round fluffy ears, one small fur tuft sticking up on top of the head, small wide-set black bead eyes with sleepy half-lidded lids, thin light eyebrows, tiny round dark brown nose, big thick glossy rose-brown lips with a small relaxed pout on a pale cream muzzle, faint pink blush. Plain round cream belly patch with a small innie belly button, no drawing or symbol. Small round tail. Mustard-yellow chunky knit scarf tied in a knot at the neck. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not CGI, not a 3D render, not Pixar style, no clumped or terry-towel fur.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1209_0147_seedream_5_5_618c25bc.png",
+  "id": "618c25bc-9035-4dae-8959-8f10bf3d5c5e",
+  "model": "seedream_5_5",
+  "kst": "1209_0147",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_164726_618c25bc-9035-4dae-8959-8f10bf3d5c5e.png",
+  "params": {
+   "prompt": "Scene: exactly the same bathroom, mirror, honey wooden frame, cream wall, mint tiles with the pink stripe, round window, counter, toothbrush cup and fixed camera as the attached first image, a few seconds later; the bathrobe and towel headband are gone and the folded sweater is no longer on the counter, only the folded mustard-yellow scarf remains. Camera: same fixed straight-on view, the reflected bear in the center filling about 50% of the frame height including its hair. Pose and expression: the bear has just pulled a cream chunky knit sweater over its head and its head has just popped out of the collar; static electricity has made all its fur stand on end: every very fine long silky strand has separated from its neighbors and lifted outward, turning the whole head into a huge soft uneven dandelion-like puff about twice its normal size, the strands slightly curved and wispy, longer and wilder on top and at the sides, the small top tuft standing straight up, a few loose strands still clinging to and reaching toward the knit collar, the fine flyaways glowing translucent in the window backlight; the fur on its arms is gently puffed too; its two round ears are still readable as rounded shapes inside the puff; the fur around the eyes and the cream muzzle stays short so the face stays clear: half-closed deadpan eyes staring straight into the mirror, big glossy rose-brown lips pressed in a flat unimpressed line, thin eyebrows level. The fur keeps exactly the same light beige-brown color, the same fineness and the same soft matte texture as the reference fur, only standing apart strand by strand. Not spiky, not clumped, not zigzag, no cartoon lightning, no sparks, no frizzy curls, no afro texture, not a different hairstyle. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush.\n\nReal photograph of a real plush bear at true small scale in a real bathroom, shallow depth of field, natural directional window light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 9:16 frame. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "9:16",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "957e0271-c240-45c5-bf5d-11408e9060dc",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_164615_957e0271-c240-45c5-bf5d-11408e9060dc.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "19e8655e-9f27-4043-8379-eed37610423b",
+      "type": "media_input",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/19e8655e-9f27-4043-8379-eed37610423b.jpg"
+     }
+    }
+   ],
+   "resolution": "2k",
+   "background": "auto",
+   "batch_size": 1,
+   "width": 1536,
+   "height": 2720,
+   "folder_id": null
+  }
+ },
+ {
+  "file": "이미지/1209_0146_seedream_5_5_957e0271.png",
+  "id": "957e0271-c240-45c5-bf5d-11408e9060dc",
+  "model": "seedream_5_5",
+  "kst": "1209_0146",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_164615_957e0271-c240-45c5-bf5d-11408e9060dc.png",
+  "params": {
+   "prompt": "Scene: a real small bathroom on a bright winter morning, photographed as a straight-on view of a large rectangular wall mirror with a honey-colored wooden frame that fills about 75% of the frame; we see only the reflection in the mirror: the bear standing on the counter, behind it a cream plaster wall, mint-green square tiles on the lower wall with one thin dusty-pink tile stripe, and a small round window with a wooden frame showing pale blue sky, soft morning sunlight coming from the left. A few faint water spots and a soft diagonal glare on the glass show that it is a mirror; no camera, no phone and no person appear in the reflection. Below the mirror, in the bottom 15% of the frame, the real white stone counter edge with a small white toothbrush cup on the left and, on the right, a neatly folded cream chunky knit sweater with the mustard-yellow knit scarf folded on top. Camera: fixed, straight-on, at the bear's eye level, the reflected bear in the center filling about 45% of the frame height, with generous empty mirror space above its head. Pose and expression: the bear wears a fluffy white waffle bathrobe with a tied belt and a plain white terry towel headband that pushes back the fur on its forehead; the headband sits below its round ears so both ears and the small fur tuft on top stay fully visible and sticking up; half-closed sleepy eyes, gently patting its cheek with one paw, big glossy lips in a calm satisfied pout. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo around the whole silhouette, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush; its mustard-yellow scarf is off and folded on the counter.\n\nReal photograph of a real plush bear at true small scale in a real bathroom, shallow depth of field, natural directional window light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 9:16 frame; the top 20% is calm wall and mirror space with no objects. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "9:16",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "resolution": "2k",
+   "background": "auto",
+   "batch_size": 1,
+   "width": 1536,
+   "height": 2720,
+   "folder_id": null
+  }
+ },
+ {
+  "file": "이미지/1209_0137_seedream_5_5_0a91cd41.png",
+  "id": "0a91cd41-1dac-4794-9bed-3ea010b6f809",
+  "model": "seedream_5_5",
+  "kst": "1209_0137",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_163711_0a91cd41-1dac-4794-9bed-3ea010b6f809.png",
+  "params": {
+   "prompt": "Scene: exactly the same sidewalk, hedges, bollard, towers and camera angle as the attached previous image, at 8:58 the sun a little higher, the commuters in the background blurred with motion. Camera: same low front angle and distance, the bear filling about 45% of the frame height. Pose and expression: the bear sprinting toward the camera in total panic, both short legs off the ground mid-leap, the ivory faux-fur coat slipped half off one shoulder and flapping behind like a cape, the mustard scarf flying straight back, the coffee cup lid popped off with coffee splashing out in an arc, the black quilted chain bag swinging wildly, eyes popped wide open, thin eyebrows shot up, big lips stretched open in a desperate gasp, all its fine flyaway hairs blown flat backward by the wind so its face looks windswept. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo around the whole silhouette, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush, a plain cream belly patch with a small belly button, a mustard-yellow chunky knit scarf.\n\nReal photograph of a real plush bear at true small scale in a real location, shallow depth of field with the background softly blurred, natural directional light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 3:4 frame; the top 15% of the frame is calm softly blurred background with no objects. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "3:4",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "9cb02149-e84f-4ffd-9915-27f298590673",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_163600_9cb02149-e84f-4ffd-9915-27f298590673.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "resolution": "2k",
+   "background": "auto",
+   "batch_size": 1,
+   "width": 1760,
+   "height": 2352,
+   "folder_id": null
+  }
+ },
+ {
+  "file": "이미지/1209_0137_seedream_5_5_24fd8638.png",
+  "id": "24fd8638-7a24-4b10-a433-c42b7d60a720",
+  "model": "seedream_5_5",
+  "kst": "1209_0137",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_163707_24fd8638-7a24-4b10-a433-c42b7d60a720.png",
+  "params": {
+   "prompt": "Scene: exactly the same living room, sofa, side table, mug, mask pouch and camera angle as the attached previous image, three hours later at night, the window behind now dark blue, the small floor lamp on. Camera: same front view and distance, the bear filling about 40% of the frame height. Pose and expression: the bear has passed out in deep sleep, slumped sideways with its head hanging over the sofa armrest upside down, mouth wide open, belly up, one short arm dangling toward the floor, the plain smartphone dropped on the floor below its paw, the scarf twisted; the sheet mask has dried completely into a stiff, curled, crinkly shell like a potato chip, cracked at the edges and lifting off its face, standing up stiffly from one cheek; the fur around the mask edges is messy and flattened from sleeping. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo around the whole silhouette, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush, a plain cream belly patch with a small belly button, a mustard-yellow chunky knit scarf.\n\nReal photograph of a real plush bear at true small scale in a real location, shallow depth of field with the background softly blurred, natural directional light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 3:4 frame; the top 15% of the frame is calm softly blurred background with no objects. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "3:4",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "f9f1be87-327a-4e76-9056-09d5eff6ac90",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_163554_f9f1be87-327a-4e76-9056-09d5eff6ac90.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "resolution": "2k",
+   "background": "auto",
+   "batch_size": 1,
+   "width": 1760,
+   "height": 2352,
+   "folder_id": null
+  }
+ },
+ {
+  "file": "이미지/1209_0136_seedream_5_5_b6a61ff2.png",
+  "id": "b6a61ff2-f78d-43df-8711-2bf209e6f770",
+  "model": "seedream_5_5",
+  "kst": "1209_0136",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_163611_b6a61ff2-f78d-43df-8711-2bf209e6f770.png",
+  "params": {
+   "prompt": "Scene: a real Korean open-plan office desk inside a light grey fabric partition cubicle, over the desk a large leaf-shaped canopy made of very thin semi-translucent very pale yellow-green fabric with stitched leaf veins arches above the monitor like a soft sunshade, daylight from office windows softly glowing through it; a dark monitor pushed to the far right edge of the frame, a keyboard, a white mug and a small potted plant on the desk, the rest of the office softly blurred behind. In the background just above the top edge of the partition, the blurred hand of a team leader waves as if calling people to lunch. Camera: slightly high angle from just outside the cubicle, medium shot, the bear sitting in the desk chair in the center and filling about 40% of the frame height, the partition top edge only in the bottom 15% of the frame. Pose and expression: the bear hunches down low in the chair half hidden under the leaf canopy, pressing a plain smartphone to its ear but clearly holding it upside down, the camera lenses at the bottom by its mouth, which gives away that the call is fake; the other paw is raised beside its face palm out in a polite 'one moment please' gesture toward the waving hand; very serious busy-at-work face with thin eyebrows furrowed and big lips pursed as if saying 'yes, yes', eyes sliding away down to the lower right to avoid any eye contact, a tiny drop of sweat on its forehead. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo around the whole silhouette, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush, a plain cream belly patch with a small belly button, a mustard-yellow chunky knit scarf.\n\nReal photograph of a real plush bear at true small scale in a real location, shallow depth of field with the background softly blurred, natural directional light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 3:4 frame; the top 15% of the frame is calm softly blurred background with no objects. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "3:4",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "resolution": "2k",
+   "background": "auto",
+   "batch_size": 1,
+   "width": 1760,
+   "height": 2352,
+   "folder_id": null
+  }
+ },
+ {
+  "file": "이미지/1209_0136_seedream_5_5_a3458cb9.png",
+  "id": "a3458cb9-5479-4b0b-bda3-143636770f2d",
+  "model": "seedream_5_5",
+  "kst": "1209_0136",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_163606_a3458cb9-5479-4b0b-bda3-143636770f2d.png",
+  "params": {
+   "prompt": "Scene: a real modern Korean office meeting room, a long light-wood table, a wall screen at the far end showing only a soft blurred bar chart with no text, a glass wall with plants, laptops and paper cups on the table. In the near foreground the backs of the heads and shoulders of two office workers sit out of focus at both sides of the frame, and three more workers along the table have all turned their heads toward the bear, their faces blurred or turned away. Camera: from behind the near colleagues, looking down the table, medium shot, the bear sitting at the head of the table under the screen and filling about 40% of the frame height. Pose and expression: the bear sits in a big office chair far too large for it, propped up on a cushion with its short feet dangling, frozen mid-swipe with a short chubby pink lip balm tube, cap off, pressed against its very glossy plump lips; its head does not move, only its eyes slide sideways toward the people staring at it, thin eyebrows slightly raised, a perfectly deadpan face. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo around the whole silhouette, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush, a plain cream belly patch with a small belly button, a mustard-yellow chunky knit scarf.\n\nReal photograph of a real plush bear at true small scale in a real location, shallow depth of field with the background softly blurred, natural directional light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 3:4 frame; the top 15% of the frame is calm softly blurred background with no objects. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "3:4",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "resolution": "2k",
+   "background": "auto",
+   "batch_size": 1,
+   "width": 1760,
+   "height": 2352,
+   "folder_id": null
+  }
+ },
+ {
+  "file": "이미지/1209_0136_seedream_5_5_9cb02149.png",
+  "id": "9cb02149-e84f-4ffd-9915-27f298590673",
+  "model": "seedream_5_5",
+  "kst": "1209_0136",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_163600_9cb02149-e84f-4ffd-9915-27f298590673.png",
+  "params": {
+   "prompt": "Scene: a real downtown Seoul sidewalk on a sunny late-autumn morning, wide grey stone paving with a few fallen leaves, low trimmed hedges and a black bollard, glass office towers and a few blurred commuters in dark coats far behind, bright low morning sun from the side. Camera: low front angle at the bear's height, medium-wide shot, the bear walking toward the camera in the center and filling about 40% of the frame height. Pose and expression: a slow, elegant runway-style strut with one foot stepping forward, chin lifted toward the sun, eyes peacefully closed, big glossy lips in a smug little satisfied pout, one paw raising a plain white paper coffee cup with its tiny pinky held out elegantly. Outfit: a huge oversized ivory faux-fur coat that covers almost the whole body down to the feet so only the round head, ears, tuft and short feet show, the mustard scarf peeking at the neck, a small black quilted leather bag with a gold chain strap hanging from the other shoulder with no logo and no brand mark. Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo around the whole silhouette, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush, a plain cream belly patch with a small belly button, a mustard-yellow chunky knit scarf.\n\nReal photograph of a real plush bear at true small scale in a real location, shallow depth of field with the background softly blurred, natural directional light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 3:4 frame; the top 15% of the frame is calm softly blurred background with no objects. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "3:4",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "resolution": "2k",
+   "background": "auto",
+   "batch_size": 1,
+   "width": 1760,
+   "height": 2352,
+   "folder_id": null
+  }
+ },
+ {
+  "file": "이미지/1209_0135_seedream_5_5_f9f1be87.png",
+  "id": "f9f1be87-327a-4e76-9056-09d5eff6ac90",
+  "model": "seedream_5_5",
+  "kst": "1209_0135",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_163554_f9f1be87-327a-4e76-9056-09d5eff6ac90.png",
+  "params": {
+   "prompt": "Scene: a real Korean apartment living room at early evening, a grey fabric sofa, a small wooden side table with a white ceramic mug and an opened white sheet-mask pouch, a big window behind showing soft blue dusk light, one small floor lamp off to the side, all softly blurred. Camera: front view at the bear's eye level, medium shot, the bear sitting in the center of the sofa and filling about 40% of the frame height. Pose and expression: the bear lounges back like a spa guest with its short legs crossed and one foot bobbing, a thin white wet cotton sheet mask stuck on its face that is clearly far too small for its wide furry face, so thick fur bursts out all around the mask edges and its round ears and fur tuft stick out above it; its big plump glossy lips push out through the mouth hole in a proud satisfied pout, eyes closed in bliss through the eye holes, thin eyebrows raised contentedly above the mask; one paw gently pats the mask on its cheek, the other paw holds a plain smartphone resting on its belly (back of the phone toward camera, no logo). Character: <<<652c0ddd-0d64-485a-ad76-66b8ccf4ecd9>>>, exactly the plush bear from the reference sheet: a 30cm handcrafted plush bear with soft light beige-brown fur, very fine long silky angora-like hairs with a soft translucent flyaway halo around the whole silhouette, head much wider than the short stubby body, round fluffy ears, a small fur tuft on top of the head, small wide-set black bead eyes, thin light eyebrows, tiny dark brown nose, big thick glossy rose-brown lips on a pale cream muzzle, faint pink blush, a plain cream belly patch with a small belly button, a mustard-yellow chunky knit scarf.\n\nReal photograph of a real plush bear at true small scale in a real location, shallow depth of field with the background softly blurred, natural directional light with real soft shadows, clean true-to-life natural colors, no orange color grade. Vertical 3:4 frame; the top 15% of the frame is calm softly blurred background with no objects. Not CGI, not a 3D render, not Pixar style, not a miniature diorama, no clumped or terry-towel fur. No text, no letters, no numbers, no logos, no brand names.",
+   "aspect_ratio": "3:4",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "resolution": "2k",
+   "background": "auto",
+   "batch_size": 1,
+   "width": 1760,
+   "height": 2352,
+   "folder_id": null
+  }
+ },
+ {
+  "file": "이미지/1209_0120_gpt_image_2_6_7cf99744.png",
+  "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+  "model": "gpt_image_2_6",
+  "kst": "1209_0120",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png",
+  "params": {
+   "prompt": "Character turnaround model sheet, a real studio photograph of one handcrafted plush bear toy about 30cm tall, shown four times in a row with identical design, size and fur on every view: front view, side profile facing right, back view, and 3/4 view, evenly spaced and standing on the floor, plus a separate rounded-corner close-up panel on the far right showing the belly. Same layout as the second reference image, on a seamless pale sky-blue paper studio background with soft natural contact shadows under the feet.\n\nFUR COLOR AND DENSITY follow the first reference image exactly (the bear in the bathroom mirror): soft light beige-brown fur, a little lighter at the tips, a pale cream muzzle and a pale cream belly. Do not darken it to the deeper brown of the second reference image; use the second reference only for the layout and the design.\n\nFUR TEXTURE follows only the texture of the third reference image (the yellow fluffy creature), not its color, shape or pose: very fine, long, silky individual hairs like angora or baby-chick down, each strand visible, dense but airy, straight not curly, not clumped, a soft translucent flyaway halo of fine hairs around the whole silhouette, matte, low contrast.\n\nDesign, kept identical on every view: head much wider than the short stubby body, round fluffy ears, one small fur tuft sticking up on top of the head, small wide-set black bead eyes with sleepy half-lidded lids (not fully closed), thin light eyebrows, tiny round dark brown nose, big thick glossy rose-brown lips with a small relaxed pout on the cream muzzle, faint pink blush on the cheeks, a round plain cream belly patch with a small belly button and no pictures or symbols on it, short arms, short round feet, a small round tail visible in the back view. No clothes. Only a mustard-yellow chunky knit scarf tied loosely in a knot at the neck. The belly close-up panel shows the plain cream belly fur, the belly button and the scarf knot.\n\nSoft diffused natural studio light, gentle rim light catching the flyaway fur edges, real camera photograph, slight natural grain, sharp focus on the fur strands. No CGI, no 3D render, no Pixar style, no cartoon outline, no clumped tufts, no terry-towel texture, no curls, no glossy plastic eyes, no saturated orange color grade, no headband, no bathrobe, no extra characters, no text, no watermark, no logos, no frame borders other than the close-up panel.",
+   "aspect_ratio": "16:9",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "2468d9bd-a796-464b-b301-6c0b76554558",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_160930_2468d9bd-a796-464b-b301-6c0b76554558.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "19e8655e-9f27-4043-8379-eed37610423b",
+      "type": "media_input",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/19e8655e-9f27-4043-8379-eed37610423b.jpg"
+     }
+    }
+   ],
+   "width": 1344,
+   "height": 752,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1209_0109_gpt_image_2_6_2468d9bd.png",
+  "id": "2468d9bd-a796-464b-b301-6c0b76554558",
+  "model": "gpt_image_2_6",
+  "kst": "1209_0109",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_160930_2468d9bd-a796-464b-b301-6c0b76554558.png",
+  "params": {
+   "prompt": "A real candid iPhone photo, vertical 9:16, looking straight at a wall mirror with a simple honey-colored wooden frame in a small lived-in home bathroom on a winter morning. Real photograph, not CGI, not a 3D render, not an illustration. Soft diffuse natural daylight from a window, low contrast, muted gentle colors, slight phone-camera grain and very slight softness. Real-world imperfections: faint water spots and a soft smudge on the mirror glass, slightly uneven grout lines, a few everyday items. Wall color direction: warm cream plaster, a band of pale mint-green tiles with a thin dusty-pink tile stripe, natural wood trim. The mirror fills about three quarters of the frame height.\n\nInside the mirror reflection, centered, standing on the sink counter and facing the mirror: <<<5df78ce8-2428-40fe-8143-a88dccfbeb14>>>, exactly the plush bear from the first reference image (the character sheet): head much wider than the short stubby body, round fluffy ears, a small fur tuft sticking up on top of the head, small wide-set black bead eyes with sleepy half-lidded lids, thin light eyebrows, tiny round dark nose, big thick glossy rose-brown lips with a small relaxed pout on a cream muzzle, faint pink blush on the cheeks. It wears a tiny white waffle-cotton bathrobe loosely tied at the waist and a soft white terry spa headband pushing the forehead fur back, with both ears and the top fur tuft clearly visible outside the headband. Both paws gently pat its cheeks. In the reflection behind it: a small round window with pale morning sky on the left, and on the right wooden hooks with pink and mint hand towels and a cream knit sweater. The reflected bear fills about 45% of the frame height with empty space above its head.\n\nFUR TEXTURE is the most important detail. Copy only the fur texture of the second reference image (the yellow fluffy creature), not its color, shape or pose: very fine, long, silky individual hairs like angora or baby-chick down, each strand visible, straight not curly, not clumped, a soft translucent flyaway halo of fine hairs around the entire silhouette, slightly lighter frosted tips, matte, airy, low contrast. The bear's fur color stays warm medium brown with a cream muzzle as in the character sheet. No clumped tufts, no terry-towel fur texture, no curls, no Pixar style, no glossy plastic eyes, no saturated orange color grade.\n\nOutside the mirror, at the very bottom of the frame: the real white sink counter edge with a white ceramic cup holding a blue toothbrush on the left and a small folded mustard-yellow knit scarf on the right. No camera, no phone, no person and no hands visible in the reflection. No text, no letters, no logos anywhere.",
+   "aspect_ratio": "9:16",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "19e8655e-9f27-4043-8379-eed37610423b",
+      "type": "media_input",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/19e8655e-9f27-4043-8379-eed37610423b.jpg"
+     }
+    }
+   ],
+   "width": 752,
+   "height": 1344,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "5df78ce8-2428-40fe-8143-a88dccfbeb14",
+     "name": "posha_base",
+     "medias": [
+      {
+       "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤): small plush bear IP, photorealistic handcrafted plush with long dense fluffy brown fur and fuzzy flyaway hairs, oversized round head wider than the body, small tuft of fur on top of the head, small round bead eyes set wide apart with a sleepy half-lidded blasé look, thin light eyebrows, small round glossy nose, thick plump soft rose-brown lips on a cream muzzle with a tiny pout, very faint pink blush. Chubby round belly with a plain cream round patch of lighter fur (no drawing or symbol inside) and a small round innie belly button. Mustard-yellow knit scarf tied in a small knot at the side. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not a smooth 3D render.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1209_0026_gpt_image_2_6_aa5b0ba0.png",
+  "id": "aa5b0ba0-9470-4fee-bc27-1ae3209097c1",
+  "model": "gpt_image_2_6",
+  "kst": "1209_0026",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_152658_aa5b0ba0-9470-4fee-bc27-1ae3209097c1.png",
+  "params": {
+   "prompt": "Photorealistic vertical 9:16 photo looking straight at a large wall mirror with a warm honey-colored wooden frame in a real small bathroom on a bright winter morning. The mirror fills about three quarters of the frame height, with a little cream plaster wall visible on both sides and above it. Use the color palette of the reference image only, not its 3D style: warm cream plaster walls, a band of pale mint-green ceramic tiles with a thin dusty-pink tile stripe, honey-colored wooden trim. It must clearly read as a mirror: a soft diagonal glass sheen, a few faint dried water-droplet spots on the glass, and a thin bright edge along the frame.\n\nInside the mirror reflection: the bathroom behind the viewer, with a small round wood-framed window on the left showing a clear pale-blue morning sky with bright sunlight, and on the right a row of wooden hooks holding pink, mint and cream hand towels and a cream cable-knit sweater on the last hook. In the center of the reflection, standing on the sink counter and facing the mirror: <<<5df78ce8-2428-40fe-8143-a88dccfbeb14>>>, the small 30cm handcrafted plush bear wearing a tiny white waffle-cotton bathrobe tied at the waist with a small pocket, and a white towel wrapped into a neat round turban with both ears tucked inside. Both paws gently patting its cheeks, sleepy half-closed eyes, glossy thick plump rose-brown lips with a tiny satisfied pout. The reflected bear fills about 45% of the frame height, with clear empty mirror space above the turban and on both sides. Its fur is long, soft and combed smooth, flowing naturally in one direction like a real photographed plush, no curls.\n\nOutside the mirror, in the bottom 15% of the frame: the real white ceramic countertop edge with a white ceramic toothbrush cup holding a blue toothbrush on the left and a small folded mustard-yellow knit scarf on the right, both small and not covering the mirror.\n\nNo camera, no phone, no person and no hands visible anywhere in the reflection. The whole scene must look like a real photograph, not CGI, not a 3D render, not a cartoon. Natural phone-camera look, slight grain. No text, no letters, no logos, no brand names anywhere.",
+   "aspect_ratio": "9:16",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "61e9c3e9-92da-4525-8ff6-4064d5e24f17",
+      "type": "media_input",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/61e9c3e9-92da-4525-8ff6-4064d5e24f17.jpg"
+     }
+    }
+   ],
+   "width": 752,
+   "height": 1344,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "5df78ce8-2428-40fe-8143-a88dccfbeb14",
+     "name": "posha_base",
+     "medias": [
+      {
+       "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤): small plush bear IP, photorealistic handcrafted plush with long dense fluffy brown fur and fuzzy flyaway hairs, oversized round head wider than the body, small tuft of fur on top of the head, small round bead eyes set wide apart with a sleepy half-lidded blasé look, thin light eyebrows, small round glossy nose, thick plump soft rose-brown lips on a cream muzzle with a tiny pout, very faint pink blush. Chubby round belly with a plain cream round patch of lighter fur (no drawing or symbol inside) and a small round innie belly button. Mustard-yellow knit scarf tied in a small knot at the side. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not a smooth 3D render.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1209_0016_gpt_image_2_6_e5793703.png",
+  "id": "e5793703-6dc4-4eb3-9205-05aed22da0ac",
+  "model": "gpt_image_2_6",
+  "kst": "1209_0016",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_151632_e5793703-6dc4-4eb3-9205-05aed22da0ac.png",
+  "params": {
+   "prompt": "Photorealistic vertical photo of a real small bathroom on a bright winter morning, the camera placed exactly where the mirror is, looking straight at the sink counter. Use the color palette of the reference image only, not its 3D style: warm cream plaster walls, a band of pale mint-green ceramic tiles with a thin dusty-pink tile stripe below, honey-colored wooden trim, and a small round window with a wooden frame showing a clear pale-blue morning sky. Bright soft sunlight from the window, airy and cheerful, slightly faded film-like highlights. Real textures: glossy tiles with grout lines, a white ceramic countertop and basin edge filling the bottom of the frame, a white ceramic toothbrush cup with a blue toothbrush, a neatly folded mustard-yellow knit scarf on the counter, pink, mint and cream hand towels on wooden hooks on the right, a cream knit sweater hanging on the last hook. The top fifth of the frame is plain cream wall. The whole scene must look like a real photograph, not CGI, not a 3D render, not a cartoon.\n\nStanding on the countertop next to the toothbrush cup, facing the camera as if looking into the mirror: <<<5df78ce8-2428-40fe-8143-a88dccfbeb14>>>, the small 30cm handcrafted plush bear wearing a tiny white waffle-cotton bathrobe tied at the waist, and a white towel wrapped into a neat round turban on its head with both ears tucked inside. Both paws gently patting its cheeks, sleepy half-lidded eyes, glossy thick plump rose-brown lips with a tiny satisfied pout. The bear fills about half of the frame height. Its visible fur is long, soft and combed smooth, flowing naturally in one direction like a real photographed plush, no curls.\n\nNatural phone-camera look, slight grain. No text, no letters, no logos, no brand names anywhere.",
+   "aspect_ratio": "3:4",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "61e9c3e9-92da-4525-8ff6-4064d5e24f17",
+      "type": "media_input",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/61e9c3e9-92da-4525-8ff6-4064d5e24f17.jpg"
+     }
+    }
+   ],
+   "width": 880,
+   "height": 1168,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "5df78ce8-2428-40fe-8143-a88dccfbeb14",
+     "name": "posha_base",
+     "medias": [
+      {
+       "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤): small plush bear IP, photorealistic handcrafted plush with long dense fluffy brown fur and fuzzy flyaway hairs, oversized round head wider than the body, small tuft of fur on top of the head, small round bead eyes set wide apart with a sleepy half-lidded blasé look, thin light eyebrows, small round glossy nose, thick plump soft rose-brown lips on a cream muzzle with a tiny pout, very faint pink blush. Chubby round belly with a plain cream round patch of lighter fur (no drawing or symbol inside) and a small round innie belly button. Mustard-yellow knit scarf tied in a small knot at the side. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not a smooth 3D render.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1208_2231_gpt_image_2_6_e1bb69f9.png",
+  "id": "e1bb69f9-9acd-40d3-b379-d5d5ea02b200",
+  "model": "gpt_image_2_6",
+  "kst": "1208_2231",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_133132_e1bb69f9-9acd-40d3-b379-d5d5ea02b200.png",
+  "params": {
+   "prompt": "Photorealistic candid photo of a real Seoul tech office, a developer's cubicle seen by someone standing just outside it: camera at standing eye level, angled down about 30 degrees, looking in under the front edge of a dark-green fabric desk canopy (a small tent-like privacy canopy stretched over the desk). The canopy fabric with its soft scalloped hem fills about the top fifth of the frame and casts a cozy greenish shade. Inside the nook: a light-wood desk, dual monitors on the right side of the frame seen at a side angle (screens not visible), a mechanical keyboard, a ceramic coffee mug. In the lower-left corner, out of focus, the top edge of a grey fabric partition with a team leader's blurred hand resting on it; no face visible. The whole scene must look like a real photograph, not CGI, not a 3D render.\n\nSitting in a grey office chair with a small cushion, body turned toward the monitors on the right, face in three-quarter view toward the camera, shoulders hunched and head ducked slightly down as if trying to become invisible: <<<5df78ce8-2428-40fe-8143-a88dccfbeb14>>>, the small 30cm handcrafted plush bear, no clothes, mustard-yellow knit scarf tied at the side, plain cream round belly fur patch and small innie belly button visible. A vivid, comical expression: small bead eyes pushed all the way to the right edge, away from the camera, desperately avoiding eye contact, eyebrows raised in a worried slant, cheeks flushed a bit pinker, one tiny sweat drop on its temple, glossy thick plump rose-brown lips pressed tight against an uncapped, thick, pink lip balm stick (clearly a lip balm with its cap off, no logo, no text). The bear fills about half of the frame height.\n\nFur: long brown plush fur combed smooth and flowing downward along the head and body in natural directions, no curls, no frizz, individual strands visible, soft sheen, only a few flyaway hairs at the edges, not uniform spiky CG fur.\n\nNatural phone-camera look, slight grain, shallow depth of field. No text, no letters, no logos, no brand names, no readable screens anywhere.",
+   "aspect_ratio": "3:4",
+   "medias": [],
+   "width": 880,
+   "height": 1168,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "5df78ce8-2428-40fe-8143-a88dccfbeb14",
+     "name": "posha_base",
+     "medias": [
+      {
+       "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤): small plush bear IP, photorealistic handcrafted plush with long dense fluffy brown fur and fuzzy flyaway hairs, oversized round head wider than the body, small tuft of fur on top of the head, small round bead eyes set wide apart with a sleepy half-lidded blasé look, thin light eyebrows, small round glossy nose, thick plump soft rose-brown lips on a cream muzzle with a tiny pout, very faint pink blush. Chubby round belly with a plain cream round patch of lighter fur (no drawing or symbol inside) and a small round innie belly button. Mustard-yellow knit scarf tied in a small knot at the side. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not a smooth 3D render.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1208_2220_gpt_image_2_6_c18207ab.png",
+  "id": "c18207ab-1b54-4694-9ed9-f71f77ab9f60",
+  "model": "gpt_image_2_6",
+  "kst": "1208_2220",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_132017_c18207ab-1b54-4694-9ed9-f71f77ab9f60.png",
+  "params": {
+   "prompt": "Photorealistic candid photo of a real modern Seoul office meeting room, shot from 2-3 meters away at the far end of a long light-wood meeting table: glass wall, a large wall screen glowing with a blurred blank chart (no readable text), laptops closed or angled away (no logos), paper cups, natural window light mixed with soft ceiling light. Five or six office workers in plain sweaters and shirts sit along the table and have all just turned their heads toward the end of the table at the same moment; their faces are softly out of focus and not identifiable. The whole scene must look like a real photograph, not CGI, not a 3D render.\n\nAt the end of the table, sitting on a grey office chair with a cushion so it can reach the table: <<<5df78ce8-2428-40fe-8143-a88dccfbeb14>>>, a small 30cm handcrafted plush bear, no clothes, only the mustard-yellow knit scarf tied at the side, the plain cream round belly fur patch and small innie belly button visible. It is frozen mid-motion holding a small plain lip balm tube (no logo, no text) pressed against its glossy thick plump rose-brown lips, face still blasé, only the small bead eyes sliding sideways to check everyone staring. The bear fills only about one third of the frame height; the meeting room is clearly visible around it.\n\nFur like a real long-haired plush toy photographed up close: brown strands flow downward along the head and body in natural directions, slightly clumped, individual strands visible, soft sheen where the window light hits, only a few flyaway hairs at the edges, not uniform spiky CG fur.\n\nCamera at seated eye height, natural phone-camera look, slight grain, shallow depth of field. No text, no letters, no logos, no brand names, no readable screens anywhere.",
+   "aspect_ratio": "3:4",
+   "medias": [],
+   "width": 880,
+   "height": 1168,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "5df78ce8-2428-40fe-8143-a88dccfbeb14",
+     "name": "posha_base",
+     "medias": [
+      {
+       "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤): small plush bear IP, photorealistic handcrafted plush with long dense fluffy brown fur and fuzzy flyaway hairs, oversized round head wider than the body, small tuft of fur on top of the head, small round bead eyes set wide apart with a sleepy half-lidded blasé look, thin light eyebrows, small round glossy nose, thick plump soft rose-brown lips on a cream muzzle with a tiny pout, very faint pink blush. Chubby round belly with a plain cream round patch of lighter fur (no drawing or symbol inside) and a small round innie belly button. Mustard-yellow knit scarf tied in a small knot at the side. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not a smooth 3D render.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1208_2144_gpt_image_2_6_7288d013.png",
+  "id": "7288d013-8ec6-4475-b72b-acbefa7f6a3b",
+  "model": "gpt_image_2_6",
+  "kst": "1208_2144",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_124432_7288d013-8ec6-4475-b72b-acbefa7f6a3b.png",
+  "params": {
+   "prompt": "Photorealistic candid street photo, the SAME real Seoul office district sidewalk as the reference image (same bollards with yellow band, same glass office buildings, same planter with dry shrub, same paving stones), winter weekday morning around 8:30, low warm golden sunlight, calm unhurried atmosphere, blurred commuters in long padded winter coats walking in the background (faces not visible). The whole background must look like a real photograph, not CGI, not a 3D render.\n\nStrolling elegantly toward the camera like a runway model, one foot stepping lightly forward: <<<5df78ce8-2428-40fe-8143-a88dccfbeb14>>>, a small 30cm handcrafted plush bear with long dense fluffy brown fur, wrapped in a huge oversized ivory faux-fur coat that envelops almost the whole body down to the knees, voluminous and luxurious, worn slightly open at the front so a little of the plain cream round belly fur patch and small innie belly button peek out; the mustard-yellow knit scarf tucked inside the big fur collar. A small black quilted leather shoulder bag with a gold chain strap hangs at the side (no logo, no emblem, no clasp symbol, no text). One paw holds a plain white takeaway coffee cup with a plain brown sleeve and white lid (no logo, no text) gracefully at chest height, the other paw resting lightly on the gold chain strap. Eyes softly closed, chin slightly lifted, savoring the morning sun, a faint contented smile on glossy thick plump rose-brown lips, fur neatly groomed, a tiny puff of warm breath in the cold air. Relaxed, luxurious, enjoying every second.\n\nScale cue: the bear is about as tall as a nearby street bollard. Camera at low sidewalk height, shallow depth of field, natural phone-camera look. No text, no letters, no logos, no brand names, no readable signs anywhere.",
+   "aspect_ratio": "3:4",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "2c860cda-1463-4bdc-ace2-5995f24ee7b0",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_124007_2c860cda-1463-4bdc-ace2-5995f24ee7b0.png"
+     }
+    }
+   ],
+   "width": 880,
+   "height": 1168,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "5df78ce8-2428-40fe-8143-a88dccfbeb14",
+     "name": "posha_base",
+     "medias": [
+      {
+       "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤): small plush bear IP, photorealistic handcrafted plush with long dense fluffy brown fur and fuzzy flyaway hairs, oversized round head wider than the body, small tuft of fur on top of the head, small round bead eyes set wide apart with a sleepy half-lidded blasé look, thin light eyebrows, small round glossy nose, thick plump soft rose-brown lips on a cream muzzle with a tiny pout, very faint pink blush. Chubby round belly with a plain cream round patch of lighter fur (no drawing or symbol inside) and a small round innie belly button. Mustard-yellow knit scarf tied in a small knot at the side. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not a smooth 3D render.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1208_2142_gpt_image_2_6_1ab6aaa6.png",
+  "id": "1ab6aaa6-a0c5-45e5-aa0b-d9f2eed03ed1",
+  "model": "gpt_image_2_6",
+  "kst": "1208_2142",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_124205_1ab6aaa6-a0c5-45e5-aa0b-d9f2eed03ed1.png",
+  "params": {
+   "prompt": "Photorealistic candid street photo, the SAME real Seoul office district sidewalk as the reference image (same bollards with yellow band, same glass office buildings, same planter with dry shrub, same paving stones), winter weekday morning at 8:58, slightly harsher bright light, motion blur on the background commuters in long padded winter coats hurrying (faces not visible). The whole background must look like a real photograph, not CGI, not a 3D render.\n\nSprinting desperately toward the camera along the sidewalk, mid-stride with one foot off the ground: <<<5df78ce8-2428-40fe-8143-a88dccfbeb14>>>, the same small 30cm handcrafted plush bear with long dense fluffy brown fur, wearing the same ivory faux-fur cropped jacket but now flapping open and half blown back off one shoulder, messy; the mustard-yellow knit scarf loosened and flying out behind in the wind; long fur blown back and frizzy, the top tuft of fur sticking straight up. Arms pumping, one paw tightly clutching a small plain lip balm tube (no logo, no text). No coffee cup. Eyes wide open in panic, eyebrows raised, glossy thick plump rose-brown lips pressed in an urgent pout, a big puff of breath in the cold air. Plain cream round belly fur patch and small innie belly button visible.\n\nSame camera position and low sidewalk height as the reference, shallow depth of field, slight motion blur on the bear's feet, natural phone-camera snapshot look. No text, no letters, no logos, no brand names, no readable signs anywhere.",
+   "aspect_ratio": "3:4",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "2c860cda-1463-4bdc-ace2-5995f24ee7b0",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_124007_2c860cda-1463-4bdc-ace2-5995f24ee7b0.png"
+     }
+    }
+   ],
+   "width": 880,
+   "height": 1168,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "5df78ce8-2428-40fe-8143-a88dccfbeb14",
+     "name": "posha_base",
+     "medias": [
+      {
+       "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤): small plush bear IP, photorealistic handcrafted plush with long dense fluffy brown fur and fuzzy flyaway hairs, oversized round head wider than the body, small tuft of fur on top of the head, small round bead eyes set wide apart with a sleepy half-lidded blasé look, thin light eyebrows, small round glossy nose, thick plump soft rose-brown lips on a cream muzzle with a tiny pout, very faint pink blush. Chubby round belly with a plain cream round patch of lighter fur (no drawing or symbol inside) and a small round innie belly button. Mustard-yellow knit scarf tied in a small knot at the side. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not a smooth 3D render.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1208_2140_gpt_image_2_6_2c860cda.png",
+  "id": "2c860cda-1463-4bdc-ace2-5995f24ee7b0",
+  "model": "gpt_image_2_6",
+  "kst": "1208_2140",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_124007_2c860cda-1463-4bdc-ace2-5995f24ee7b0.png",
+  "params": {
+   "prompt": "Photorealistic candid street photo, a real Seoul office district sidewalk on a winter weekday morning around 8:30. Low golden winter sunlight, cold crisp air, glass office buildings, a few dry fallen leaves on the pavement, blurred commuters in long padded winter coats walking in the background (faces not visible). The whole background must look like a real photograph, not CGI, not a 3D render.\n\nWalking slowly and elegantly toward the camera along the sidewalk: <<<5df78ce8-2428-40fe-8143-a88dccfbeb14>>>, a small 30cm handcrafted plush bear with long dense fluffy brown fur, wearing a chic ivory faux-fur cropped jacket worn open at the front so the plain cream round belly fur patch and small innie belly button peek out; the mustard-yellow knit scarf is visible tucked inside the fur collar. Holding a plain white takeaway coffee cup with a plain brown paper sleeve and white lid (no logo, no text, no brand) in one paw. Sleepy half-lidded relaxed blasé eyes, glossy thick plump rose-brown lips, fur neatly groomed, a tiny puff of warm breath in the cold air. Calm, unhurried, stylish.\n\nScale cue: the bear is about as tall as the bottom of a nearby street bollard / below an adult's knee. Camera at low sidewalk height, shallow depth of field, natural phone-camera look. No text, no letters, no logos, no brand names, no readable signs anywhere.",
+   "aspect_ratio": "3:4",
+   "medias": [],
+   "width": 880,
+   "height": 1168,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "5df78ce8-2428-40fe-8143-a88dccfbeb14",
+     "name": "posha_base",
+     "medias": [
+      {
+       "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤): small plush bear IP, photorealistic handcrafted plush with long dense fluffy brown fur and fuzzy flyaway hairs, oversized round head wider than the body, small tuft of fur on top of the head, small round bead eyes set wide apart with a sleepy half-lidded blasé look, thin light eyebrows, small round glossy nose, thick plump soft rose-brown lips on a cream muzzle with a tiny pout, very faint pink blush. Chubby round belly with a plain cream round patch of lighter fur (no drawing or symbol inside) and a small round innie belly button. Mustard-yellow knit scarf tied in a small knot at the side. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not a smooth 3D render.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1208_2124_gpt_image_2_6_dccf9fc9.png",
+  "id": "dccf9fc9-6e37-4a4e-9da5-efc465fd73e1",
+  "model": "gpt_image_2_6",
+  "kst": "1208_2124",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_122455_dccf9fc9-6e37-4a4e-9da5-efc465fd73e1.png",
+  "params": {
+   "prompt": "Same exact room, same gray fabric sofa, same floor lamp, same ceramic mug on the same wooden side table, same opened plain white mask pouch, same camera height and angle as the reference image, but three hours later: deeper night outside the window, only the floor lamp on, slightly dimmer warm light. Photorealistic candid smartphone photo, real textures, the whole background must look like a real photograph, not CGI, not a 3D render.\n\n<<<5df78ce8-2428-40fe-8143-a88dccfbeb14>>>, the same small 30cm handcrafted plush bear with long dense fluffy brown fur, has fallen asleep sideways, slumped over onto the sofa cushion as if it dozed off mid-scroll. Mouth slightly open, thick plump rose-brown lips, eyes fully closed. The white sheet mask has slid half off the face and hangs crooked across one cheek, completely dried out: stiff, wrinkled, edges curled up and crispy, the eye holes now in the wrong place. Forehead fur and the tuft on top of the head are fully exposed and slightly frizzy. The smartphone slipped from its paws and rests on its round belly, screen still glowing (screen content blurred, no readable text). The mustard-yellow knit scarf is a little loosened. Plain cream belly fur patch and small innie belly button visible.\n\nNo text, no letters, no logos, no brand names anywhere.",
+   "aspect_ratio": "3:4",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "1a5a8a62-4d16-4ead-a0b4-7a50d2d2b56c",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_114438_1a5a8a62-4d16-4ead-a0b4-7a50d2d2b56c.png"
+     }
+    }
+   ],
+   "width": 880,
+   "height": 1168,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "5df78ce8-2428-40fe-8143-a88dccfbeb14",
+     "name": "posha_base",
+     "medias": [
+      {
+       "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤): small plush bear IP, photorealistic handcrafted plush with long dense fluffy brown fur and fuzzy flyaway hairs, oversized round head wider than the body, small tuft of fur on top of the head, small round bead eyes set wide apart with a sleepy half-lidded blasé look, thin light eyebrows, small round glossy nose, thick plump soft rose-brown lips on a cream muzzle with a tiny pout, very faint pink blush. Chubby round belly with a plain cream round patch of lighter fur (no drawing or symbol inside) and a small round innie belly button. Mustard-yellow knit scarf tied in a small knot at the side. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not a smooth 3D render.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1208_2044_gpt_image_2_6_1a5a8a62.png",
+  "id": "1a5a8a62-4d16-4ead-a0b4-7a50d2d2b56c",
+  "model": "gpt_image_2_6",
+  "kst": "1208_2044",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_114438_1a5a8a62-4d16-4ead-a0b4-7a50d2d2b56c.png",
+  "params": {
+   "prompt": "Photorealistic candid smartphone photo, evening in a real small Seoul studio apartment living room. Warm floor-lamp light, a gray fabric sofa with a chunky knit blanket draped over the arm, real textures everywhere: woven fabric, wooden side table, soft shadows. The whole background must look like a real photograph, not CGI, not a 3D render.\n\nOn the sofa sits <<<5df78ce8-2428-40fe-8143-a88dccfbeb14>>>, a small 30cm handcrafted plush bear with long dense fluffy brown fur, leaning back against a sofa cushion with short legs stretched straight out. No clothes, only the mustard-yellow knit scarf tied at the side; the plain cream round belly fur patch and small innie belly button are visible. A white sheet face mask is stuck on its face over the fur: fluffy fur sticks out around the edges of the mask, the round ears poke out above it, the eye holes show the small sleepy half-lidded bead eyes, and the mouth hole shows its thick plump rose-brown lips with a tiny pout. Holding a smartphone with both paws, looking down at the screen with a completely blasé, unbothered expression.\n\nScale cue: a ceramic coffee mug on the side table next to the sofa is about the same height as the bear. Beside the bear on the sofa, an opened plain white sheet-mask pouch with no logo and no text.\n\nCamera slightly above sofa height, shallow depth of field, natural phone-camera look, slight grain. No text, no letters, no logos, no brand names anywhere.",
+   "aspect_ratio": "3:4",
+   "medias": [],
+   "width": 880,
+   "height": 1168,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [
+    {
+     "id": "5df78ce8-2428-40fe-8143-a88dccfbeb14",
+     "name": "posha_base",
+     "medias": [
+      {
+       "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298_min.webp",
+       "type": "image_job"
+      }
+     ],
+     "category": "character",
+     "description": "Posha (뽀샤): small plush bear IP, photorealistic handcrafted plush with long dense fluffy brown fur and fuzzy flyaway hairs, oversized round head wider than the body, small tuft of fur on top of the head, small round bead eyes set wide apart with a sleepy half-lidded blasé look, thin light eyebrows, small round glossy nose, thick plump soft rose-brown lips on a cream muzzle with a tiny pout, very faint pink blush. Chubby round belly with a plain cream round patch of lighter fur (no drawing or symbol inside) and a small round innie belly button. Mustard-yellow knit scarf tied in a small knot at the side. Default: no clothes; outfits only per situation. Personality: a bit blasé, loves beauty. Not a smooth 3D render.",
+     "ip_detected": false,
+     "video_medias": []
+    }
+   ],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1208_2016_gpt_image_2_6_1498e025.png",
+  "id": "1498e025-0e67-4af5-8085-d3f8c53af298",
+  "model": "gpt_image_2_6",
+  "kst": "1208_2016",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_111655_1498e025-0e67-4af5-8085-d3f8c53af298.png",
+  "params": {
+   "prompt": "Character design sheet of the exact same plush bear character as the reference image: same face, same oversized round head wider than the body, same long dense fluffy brown fur with fuzzy flyaway hairs and soft rim light, same small tuft of fur on top of the head, same small round bead eyes set wide apart with a sleepy half-lidded look and thin light eyebrows, same small round glossy nose, same thick plump soft rose-brown lips on a cream muzzle with a tiny relaxed pout, same very faint pink blush on the cheeks. Photorealistic handcrafted plush texture, NOT a smooth 3D render.\n\nCHANGE: no suit, no shirt, no tie, no clothes at all. The bear is naked plush with a chubby round belly. On the belly: a plain soft cream-colored round patch of lighter fur, just natural fur coloring with no drawing, no symbol, no icon, no picture inside it. In the middle of the cream patch, a small cute round innie belly button. Around the neck: a small cute mustard-yellow knit scarf tied in a little knot at the side with two short ends hanging down.\n\nLayout on a plain soft light blue studio background, evenly lit, same bear repeated four times standing in a row at equal size: front view, side view facing right, back view (round fluffy tail, scarf knot visible), three-quarter view. In the right part of the sheet, one close-up crop of the belly showing the cream fur patch and the belly button. Clean character turnaround sheet, no text, no labels, no letters.",
+   "aspect_ratio": "16:9",
+   "medias": [
+    {
+     "role": "image",
+     "data": {
+      "id": "f844f608-d6c7-4043-a7c3-20d458d7261d",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_010246_f844f608-d6c7-4043-a7c3-20d458d7261d.png"
+     }
+    }
+   ],
+   "width": 1344,
+   "height": 752,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1208_1002_gpt_image_2_6_f6d1d3ed.png",
+  "id": "f6d1d3ed-ff03-47a2-9427-17b97bb692bd",
+  "model": "gpt_image_2_6",
+  "kst": "1208_1002",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_010248_f6d1d3ed-ff03-47a2-9427-17b97bb692bd.png",
+  "params": {
+   "prompt": "Cute handcrafted plush bear character for an IP, brown bear in a dark suit, white shirt and red tie, redesigned to be much cuter. Gender-neutral look: a short round fluffy cap of slightly darker curly fur covering the top of the head like a soft cloud, not slicked back, no parting. Oversized round head wider than the body, chubby round belly pushing out the suit. Realistic dense fluffy fur with long soft strands, fuzzy flyaway hairs and soft rim light on the edges. Very faint pink blush on both cheeks as if the fur tips are lightly dyed pink. Small round bead eyes set wide apart with a tiny highlight, slightly sleepy half-lidded look, thin light eyebrows. Small round glossy nose. Thick plump lips in soft rose-brown on a cream muzzle, a tiny relaxed pout. Studio portrait, soft light blue background, shallow depth of field, photorealistic plush texture, 1:1. No thin lips, no large eyes, no big nose, no short flat fur, no smooth 3D render, no cartoon outline, no slicked-back hair.",
+   "aspect_ratio": "1:1",
+   "medias": [],
+   "width": 1024,
+   "height": 1024,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "이미지/1208_1002_gpt_image_2_6_f844f608.png",
+  "id": "f844f608-d6c7-4043-a7c3-20d458d7261d",
+  "model": "gpt_image_2_6",
+  "kst": "1208_1002",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_010246_f844f608-d6c7-4043-a7c3-20d458d7261d.png",
+  "params": {
+   "prompt": "Cute handcrafted plush bear character for an IP, brown bear in a dark suit, white shirt and red tie, redesigned to be much cuter. No hairstyle at all: the head is covered only with natural dense fluffy bear fur, with one tiny soft fur tuft on top of the head like a small cowlick, gender-neutral look. Oversized round head wider than the body, chubby round belly pushing out the suit. Realistic dense fluffy fur with long soft strands, fuzzy flyaway hairs and soft rim light on the edges. Very faint pink blush on both cheeks as if the fur tips are lightly dyed pink. Small round bead eyes set wide apart with a tiny highlight, slightly sleepy half-lidded look, thin light eyebrows. Small round glossy nose. Thick plump lips in soft rose-brown on a cream muzzle, a tiny relaxed pout. Studio portrait, soft light blue background, shallow depth of field, photorealistic plush texture, 1:1. No thin lips, no large eyes, no big nose, no short flat fur, no smooth 3D render, no cartoon outline, no slicked-back hair.",
+   "aspect_ratio": "1:1",
+   "medias": [],
+   "width": 1024,
+   "height": 1024,
+   "quality": "low",
+   "resolution": "1k",
+   "model": "aurora-img-alpha",
+   "remove_bg": false,
+   "reference_elements": [],
+   "output_format": "png"
+  }
+ },
+ {
+  "file": "영상/1209_0204_seedance_2_0_mini_290fcc9e.mp4",
+  "id": "290fcc9e-19b2-4114-9c53-a9ced94581a1",
+  "model": "seedance_2_0_mini",
+  "kst": "1209_0204",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_170451_290fcc9e-19b2-4114-9c53-a9ced94581a1.mp4",
+  "params": {
+   "prompt": "0-1s: the plush bear with its head stuck inside the cream knit sweater tugs the sweater down with both paws. 1-1.5s: its head pops out of the collar and its fur instantly rises from the friction of the wool: the very fine long silky strands separate one by one and lift outward into a huge soft uneven dandelion-like puff about twice the head size, longest on top and at the sides, the top tuft springing straight up, a few strands clinging toward the knit collar, flyaways glowing translucent in the window light. From this moment until the very last frame the fur puff stays fully raised and exactly as big as in the end image; it never flattens, never shrinks, never settles back down. 1.5-2s: the bear lowers its paws to its chest. 2-5s: completely still for three full seconds, half-closed deadpan eyes staring straight into the mirror, big glossy rose-brown lips in a flat unimpressed pout, only the finest flyaway tips drifting very slightly. The fur keeps exactly its fine soft matte texture and light beige-brown color: not spiky, not clumped, not zigzag. Absolutely no lightning bolt, no blue light, no sparks, no glow, no drawn electric effect, no cartoon effects of any kind. Sounds: soft knit rustle, one tiny faint crackle, then quiet. Fixed camera that never moves, the wooden mirror frame and the bathroom stay exactly still; we only see the bear's reflection in the mirror. The bear always faces the mirror straight on: no side view, no back view, it never turns around. It keeps its big thick glossy rose-brown lips the whole time its face is visible, small black bead eyes, thin eyebrows, round ears and very fine long silky light beige-brown fur exactly as in the reference sheet. Real photograph look of a real handcrafted plush bear in a real bathroom with natural window light, not CGI, not 3D animation, not Pixar. Smooth continuous natural movement like a real living creature, not stop motion. Sound: only soft, quiet, short real sound effects of the actions, no background music, no singing, no humming, no speech, no voice.",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "medias": [
+    {
+     "role": "start_image",
+     "data": {
+      "id": "c7f54961-2333-40c0-bba7-9936f17f68b6",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165658_c7f54961-2333-40c0-bba7-9936f17f68b6.png"
+     }
+    },
+    {
+     "role": "end_image",
+     "data": {
+      "id": "904cbd7f-2a7c-4d93-bc0f-1699da055c11",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165441_904cbd7f-2a7c-4d93-bc0f-1699da055c11.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "width": 720,
+   "height": 1280,
+   "genre": "auto",
+   "resolution": "720p",
+   "generate_audio": true,
+   "multi_shots": false,
+   "multi_shot_mode": "custom",
+   "multi_prompt": [],
+   "speedramp": "auto",
+   "reference_elements": [],
+   "prompt_language": "en"
+  }
+ },
+ {
+  "file": "영상/1209_0200_seedance_2_0_mini_5bab6032.mp4",
+  "id": "5bab6032-7828-4b52-a10c-499fb3638962",
+  "model": "seedance_2_0_mini",
+  "kst": "1209_0200",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_170006_5bab6032-7828-4b52-a10c-499fb3638962.mp4",
+  "params": {
+   "prompt": "0-1.5s: the plush bear with its head stuck inside the cream knit sweater wriggles and tugs the sweater down with both paws. 1.5-2s: its head pops out of the collar and at that instant static electricity makes all its fur rise: the very fine long silky strands separate one by one and lift outward in a soft uneven dandelion-like puff that grows to about twice the head size, longest on top and at the sides, the top tuft springing straight up, a few strands clinging toward the knit collar, flyaways glowing translucent in the window light; the fur keeps exactly its fine soft texture and color, not spiky, not clumped, no cartoon lightning, no sparks. 2-3.5s: the puff settles slightly and trembles, the bear slowly lowers its paws to its chest. 3.5-5s: completely still, half-closed deadpan eyes staring straight into the mirror, big glossy lips in a flat unimpressed pout, holding the pose. Sounds: soft knit rustle, one tiny faint crackle of static, then silence. Fixed camera that never moves, the wooden mirror frame and the bathroom stay exactly still; we only see the bear's reflection in the mirror. The bear always faces the mirror straight on: no side view, no back view, it never turns around. It keeps its big thick glossy rose-brown lips the whole time its face is visible, small black bead eyes, thin eyebrows, round ears and very fine long silky light beige-brown fur exactly as in the reference sheet. Real photograph look of a real handcrafted plush bear in a real bathroom with natural window light, not CGI, not 3D animation, not Pixar. Smooth continuous natural movement like a real living creature, not stop motion. Sound: only soft, quiet, short real sound effects of the actions, no background music, no singing, no humming, no speech, no voice.",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "medias": [
+    {
+     "role": "start_image",
+     "data": {
+      "id": "c7f54961-2333-40c0-bba7-9936f17f68b6",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165658_c7f54961-2333-40c0-bba7-9936f17f68b6.png"
+     }
+    },
+    {
+     "role": "end_image",
+     "data": {
+      "id": "904cbd7f-2a7c-4d93-bc0f-1699da055c11",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165441_904cbd7f-2a7c-4d93-bc0f-1699da055c11.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "width": 720,
+   "height": 1280,
+   "genre": "auto",
+   "resolution": "720p",
+   "generate_audio": true,
+   "multi_shots": false,
+   "multi_shot_mode": "custom",
+   "multi_prompt": [],
+   "speedramp": "auto",
+   "reference_elements": [],
+   "prompt_language": "en"
+  }
+ },
+ {
+  "file": "영상/1209_0159_seedance_2_0_mini_accbf421.mp4",
+  "id": "accbf421-5107-4f8a-805f-8abfe9ee7216",
+  "model": "seedance_2_0_mini",
+  "kst": "1209_0159",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165951_accbf421-5107-4f8a-805f-8abfe9ee7216.mp4",
+  "params": {
+   "prompt": "0-1s: the plush bear with neatly brushed glossy fur puts the tiny wooden hairbrush down on the counter, still facing the mirror. 1-2.5s: it unties the belt and flings the white waffle bathrobe off its shoulders with an excited little shimmy, the robe flying out of the frame to the side. 2.5-3.5s: still facing the mirror, it reaches straight down to the counter right below the mirror and lifts up the folded cream chunky knit sweater. 3.5-5s: it pulls the sweater over its head, its head gets stuck inside the knit with only its two round ears and the little top tuft poking out of the stretched neck opening, both short arms pushed up through the sleeves waving, the hem bunched up showing its round cream belly with the small belly button, wobbling on wide-apart short legs. Sounds: a soft clack of the brush, a whoosh of the robe, soft knit rustling. Fixed camera that never moves, the wooden mirror frame and the bathroom stay exactly still; we only see the bear's reflection in the mirror. The bear always faces the mirror straight on: no side view, no back view, it never turns around. It keeps its big thick glossy rose-brown lips the whole time its face is visible, small black bead eyes, thin eyebrows, round ears and very fine long silky light beige-brown fur exactly as in the reference sheet. Real photograph look of a real handcrafted plush bear in a real bathroom with natural window light, not CGI, not 3D animation, not Pixar. Smooth continuous natural movement like a real living creature, not stop motion. Sound: only soft, quiet, short real sound effects of the actions, no background music, no singing, no humming, no speech, no voice.",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "medias": [
+    {
+     "role": "start_image",
+     "data": {
+      "id": "ceeb7489-4aa9-4b1a-bf43-e7fdf1868a1b",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165548_ceeb7489-4aa9-4b1a-bf43-e7fdf1868a1b.png"
+     }
+    },
+    {
+     "role": "end_image",
+     "data": {
+      "id": "c7f54961-2333-40c0-bba7-9936f17f68b6",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165658_c7f54961-2333-40c0-bba7-9936f17f68b6.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "width": 720,
+   "height": 1280,
+   "genre": "auto",
+   "resolution": "720p",
+   "generate_audio": true,
+   "multi_shots": false,
+   "multi_shot_mode": "custom",
+   "multi_prompt": [],
+   "speedramp": "auto",
+   "reference_elements": [],
+   "prompt_language": "en"
+  }
+ },
+ {
+  "file": "영상/1209_0159_seedance_2_0_mini_52d91c6d.mp4",
+  "id": "52d91c6d-0fdb-4831-952a-c0496230c8bc",
+  "model": "seedance_2_0_mini",
+  "kst": "1209_0159",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165946_52d91c6d-0fdb-4831-952a-c0496230c8bc.mp4",
+  "params": {
+   "prompt": "0-1.5s: the plush bear in the white waffle bathrobe and towel headband gently pats its cheek twice with one paw, sleepy half-closed eyes, lips in a calm pout. 1.5-2.5s: it slides the white towel headband off its head upward past its ears and sets it down on the counter at the left. 2.5-4.5s: it picks up a tiny wooden hairbrush and brushes the fur on top of its head in slow strokes, the fine strands becoming smooth and glossy and the top tuft curling neatly. 4.5-5s: it lifts its chin proudly at the mirror with a smug satisfied pout, holding the brush up. Sounds: two soft taps, a soft fabric rustle, gentle brush swishes. Fixed camera that never moves, the wooden mirror frame and the bathroom stay exactly still; we only see the bear's reflection in the mirror. The bear always faces the mirror straight on: no side view, no back view, it never turns around. It keeps its big thick glossy rose-brown lips the whole time, small black bead eyes, thin eyebrows, round ears and very fine long silky light beige-brown fur exactly as in the reference sheet. Real photograph look of a real handcrafted plush bear in a real bathroom with natural window light, not CGI, not 3D animation, not Pixar. Smooth continuous natural movement like a real living creature, not stop motion. Sound: only soft, quiet, short real sound effects of the actions, no background music, no singing, no humming, no speech, no voice.",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "medias": [
+    {
+     "role": "start_image",
+     "data": {
+      "id": "957e0271-c240-45c5-bf5d-11408e9060dc",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_164615_957e0271-c240-45c5-bf5d-11408e9060dc.png"
+     }
+    },
+    {
+     "role": "end_image",
+     "data": {
+      "id": "ceeb7489-4aa9-4b1a-bf43-e7fdf1868a1b",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_165548_ceeb7489-4aa9-4b1a-bf43-e7fdf1868a1b.png"
+     }
+    },
+    {
+     "role": "image",
+     "data": {
+      "id": "7cf99744-2e16-4f78-9328-942679d2b275",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_162043_7cf99744-2e16-4f78-9328-942679d2b275.png"
+     }
+    }
+   ],
+   "width": 720,
+   "height": 1280,
+   "genre": "auto",
+   "resolution": "720p",
+   "generate_audio": true,
+   "multi_shots": false,
+   "multi_shot_mode": "custom",
+   "multi_prompt": [],
+   "speedramp": "auto",
+   "reference_elements": [],
+   "prompt_language": "en"
+  }
+ },
+ {
+  "file": "영상/1209_0047_seedance_2_0_mini_58b179ae.mp4",
+  "id": "58b179ae-ec27-473e-bbc8-680efbcbe54b",
+  "model": "seedance_2_0_mini",
+  "kst": "1209_0047",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_154734_58b179ae-ec27-473e-bbc8-680efbcbe54b.mp4",
+  "params": {
+   "prompt": "Locked-off static camera looking straight at a bathroom mirror with a honey wooden frame. The frame, the counter, the toothbrush cup and the mustard scarf in the foreground never move. All action happens inside the mirror reflection, where a small 30cm plush bear with long soft brown fur, a cream muzzle and glossy plump rose-brown lips faces the mirror. Real photographic look, bright winter morning sunlight. Smooth natural continuous motion like a real living plush, not stop-motion.\n\n0-3s: The bear, in a white waffle bathrobe and a white towel turban, gently pats its cheeks with both paws, takes a small pink lip balm out of the robe pocket and glides it over its lips, then smacks its lips once, pleased.\n\n3-7s: It unwraps the towel turban and drops it out of frame to the side, picks up a small wooden hairbrush and brushes the fur on top of its head from top to bottom until it is perfectly sleek and smooth, flowing in one direction. Satisfied little smile, chin up.\n\n7-10s: It quickly pulls the robe belt loose, shrugs the robe off its shoulders and flings it out of frame to the side in one lively motion. Without turning around, it reaches to the side of the frame, grabs a cream cable-knit sweater and pulls it down over its head.\n\n10-15s: Its head pops out of the sweater neck and instantly all of its fur bursts outward from static electricity, puffing up into a huge round frizzy ball, the top fur standing straight up. The bear freezes with a completely blank, deadpan expression, staring into the mirror without moving for the last second.\n\nThe bear always faces the mirror, never shows its back. No text, no logos, no people, no camera visible in the reflection.",
+   "aspect_ratio": "9:16",
+   "duration": 15,
+   "medias": [
+    {
+     "role": "start_image",
+     "data": {
+      "id": "aa5b0ba0-9470-4fee-bc27-1ae3209097c1",
+      "type": "image_job",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/hf_20261208_152658_aa5b0ba0-9470-4fee-bc27-1ae3209097c1.png"
+     }
+    }
+   ],
+   "width": 720,
+   "height": 1280,
+   "genre": "auto",
+   "resolution": "720p",
+   "generate_audio": false,
+   "multi_shots": false,
+   "multi_shot_mode": "custom",
+   "multi_prompt": [],
+   "speedramp": "auto",
+   "reference_elements": [],
+   "prompt_language": "en"
+  }
+ },
+ {
+  "file": "이미지/털질감참조_노란털_19e8655e.jpg",
+  "id": "19e8655e-9f27-4043-8379-eed37610423b",
+  "model": "upload",
+  "kst": "1208",
+  "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3K0IXNgAwZiJRSj40jFEij5PND0/19e8655e-9f27-4043-8379-eed37610423b.jpg",
+  "params": {}
+ }
+]
