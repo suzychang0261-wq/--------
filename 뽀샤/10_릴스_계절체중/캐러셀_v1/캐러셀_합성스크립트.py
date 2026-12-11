@@ -14,19 +14,14 @@ def ctext(d,y,t,size,fill=BROWN,stroke=4,sc=(255,255,255)):
 files=['01_1월_832a8c19.png','02_4월_11c2cf24.png','03_7월_ac17e5bc.png','04_10월_167ee857.png','05_12월_36b0715c.png','06_체중계_228f7552.png']
 lines=[(['1월, 올해의 나는 다르다'],'Jan: New year, new me'),
        (['4월, 벚꽃 피고 뱃살 지고'],'Apr: Blossoms up, belly down'),
-       (['7월, 인생 리즈 갱신'],'Jul: Peak me'),
-       (['10월, 천고마비 나만 빼고'],'Oct: Fall feast? Not me'),
+       (['7월, 거울 볼 맛 남'],'Jul: Loving the mirror'),
+       (['10월, 아직은 괜찮아'],'Oct: Still fine... for now'),
        (['12월, 지퍼가 먼저 포기함'],'Dec: The zipper quit first'),
        (['1월 1일, 결국 작년의 나'],'Jan 1: Same old me')]
 imgs=[load(x) for x in files]
 for i,(im,(ko,en)) in enumerate(zip(imgs,lines)):
-    y=440 if i<5 else 60
-    k=ko[0]; fk=f(46); fe=f(28)
-    tmp=ImageDraw.Draw(im); bw=max(tmp.textlength(k,font=fk),tmp.textlength(en,font=fe))+70
-    ov=Image.new('RGBA',(W,H),(0,0,0,0)); od=ImageDraw.Draw(ov)
-    od.rounded_rectangle(((W-bw)/2,y-18,(W+bw)/2,y+108),radius=28,fill=(250,244,234,200))
-    c=Image.alpha_composite(im.convert('RGBA'),ov).convert('RGB'); d=ImageDraw.Draw(c)
-    ctext(d,y,k,46,stroke=0); ctext(d,y+60,en,28,stroke=0,fill=(120,95,78))
+    c=im.copy(); d=ImageDraw.Draw(c); y=62
+    ctext(d,y,ko[0],46,stroke=4); ctext(d,y+62,en,28,stroke=3)
     c.save(out+f'{i+2:02d}.jpg',quality=93)
 # cover
 cov=Image.new('RGB',(W,H),CREAM); d=ImageDraw.Draw(cov)
